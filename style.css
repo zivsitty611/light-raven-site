@@ -17,8 +17,10 @@ a:hover{color:#F0C98A}
 /* Orgonite hub + custom order pages */
 .page-shell{
   background:#15131F;
-  color:#EDE6DA;
+  color:#F4EEE4;
   font-family:'Heebo',sans-serif;
+  font-size:19px;
+  line-height:1.8;
   min-height:100vh;
 }
 .site-header{
@@ -33,14 +35,14 @@ a:hover{color:#F0C98A}
 }
 .brand{
   font-family:'Frank Ruhl Libre',serif;
-  font-size:28px;
-  color:#EDE6DA;
+  font-size:30px;
+  color:#F4EEE4;
   text-decoration:none;
 }
-.brand:hover{color:#F4EEE4}
+.brand:hover{color:#FFF8EE}
 .header-back{
   text-decoration:none;
-  font-size:16px;
+  font-size:18px;
 }
 .wrap{
   max-width:1200px;
@@ -51,8 +53,9 @@ a:hover{color:#F0C98A}
 .eyebrow{
   margin:0;
   font-size:15px;
-  letter-spacing:4px;
-  color:#B8AE9F;
+  font-weight:500;
+  letter-spacing:2.4px;
+  color:#E2C48A;
 }
 .display{
   margin:0;
@@ -65,31 +68,32 @@ a:hover{color:#F0C98A}
   margin:0 0 20px;
   font-family:'Frank Ruhl Libre',serif;
   font-weight:500;
-  font-size:clamp(28px,4vw,36px);
+  font-size:clamp(1.75rem,4vw,2.5rem);
   line-height:1.25;
+  color:#F7F1E6;
 }
 .lead{
   margin:0;
-  font-size:18px;
-  line-height:1.8;
-  color:#D6CEC1;
+  font-size:19px;
+  line-height:1.82;
+  color:#F4EEE4;
 }
 .muted{
   margin:0;
-  font-size:16px;
-  line-height:1.75;
-  color:#B8AE9F;
+  font-size:17.5px;
+  line-height:1.8;
+  color:#E8DCCB;
 }
 .btn{
   display:inline-flex;
   align-items:center;
   justify-content:center;
-  min-height:48px;
-  padding:10px 26px;
+  min-height:52px;
+  padding:12px 28px;
   border-radius:999px;
   text-decoration:none;
-  font-weight:500;
-  font-size:16px;
+  font-weight:600;
+  font-size:18px;
   line-height:1.3;
   text-align:center;
   transition:background .2s,color .2s,border-color .2s,transform .2s,box-shadow .2s;
@@ -182,7 +186,7 @@ a:hover{color:#F0C98A}
 }
 .jump-link{
   align-self:flex-start;
-  font-size:16px;
+  font-size:18px;
   text-decoration:none;
 }
 .cta-row{
@@ -201,8 +205,8 @@ a:hover{color:#F0C98A}
   margin:0 0 16px;
   font-family:'Frank Ruhl Libre',serif;
   font-weight:500;
-  font-size:28px;
-  color:#D9A35B;
+  font-size:clamp(1.75rem,4vw,2.25rem);
+  color:#E8B86A;
 }
 .path-grid,
 .product-grid,
@@ -225,9 +229,10 @@ a:hover{color:#F0C98A}
   gap:14px;
   padding:0;
   overflow:hidden;
-  border:1px solid #3A3548;
+  border:1px solid #4A4258;
   border-radius:20px;
-  background:#1D1A2A;
+  background:#221E2E;
+  box-shadow:0 10px 28px rgba(0,0,0,.18);
   transition:border-color .25s,transform .25s,box-shadow .25s;
 }
 .card:hover{
@@ -266,23 +271,23 @@ a:hover{color:#F0C98A}
   margin:0;
   font-family:'Frank Ruhl Libre',serif;
   font-weight:500;
-  font-size:26px;
+  font-size:28px;
   line-height:1.25;
-  color:#EDE6DA;
+  color:#F7F1E6;
 }
 .card .btn{margin-top:auto;align-self:flex-start}
 .soft-card{
   padding:24px 22px;
-  border:1px solid #3A3548;
+  border:1px solid #4A4258;
   border-radius:18px;
-  background:#1D1A2A;
+  background:#221E2E;
 }
 .soft-card h3{
   margin:0 0 8px;
   font-family:'Frank Ruhl Libre',serif;
   font-weight:500;
-  font-size:22px;
-  color:#D9A35B;
+  font-size:24px;
+  color:#E8B86A;
 }
 .about-block{
   max-width:1200px;
@@ -295,12 +300,12 @@ a:hover{color:#F0C98A}
   gap:12px;
   align-items:flex-start;
   padding:18px 18px;
-  border:1px solid #3A3548;
+  border:1px solid #4A4258;
   border-radius:16px;
-  background:#1D1A2A;
-  color:#D6CEC1;
-  font-size:16px;
-  line-height:1.65;
+  background:#221E2E;
+  color:#F4EEE4;
+  font-size:17.5px;
+  line-height:1.75;
 }
 .benefit-item::before{
   content:"";
@@ -360,9 +365,9 @@ a:hover{color:#F0C98A}
 }
 .portrait-video-card figcaption{
   margin:0;
-  color:#B8AE9F;
-  font-size:15px;
-  line-height:1.5;
+  color:#E8DCCB;
+  font-size:17.5px;
+  line-height:1.6;
   text-align:center;
 }
 .atmosphere-photos{
@@ -380,42 +385,43 @@ a:hover{color:#F0C98A}
 .step-card{
   position:relative;
   padding:24px 20px 22px;
-  border:1px solid #3A3548;
+  border:1px solid #4A4258;
   border-radius:18px;
-  background:#1D1A2A;
+  background:#221E2E;
 }
 .step-num{
   display:inline-flex;
   align-items:center;
   justify-content:center;
-  width:36px;
-  height:36px;
+  width:40px;
+  height:40px;
   margin-bottom:12px;
   border-radius:50%;
   background:#D9A35B;
   color:#15131F;
-  font-weight:500;
-  font-size:16px;
+  font-weight:600;
+  font-size:18px;
 }
 .step-card h3{
   margin:0 0 8px;
   font-family:'Frank Ruhl Libre',serif;
   font-weight:500;
-  font-size:22px;
+  font-size:24px;
+  color:#F7F1E6;
 }
 .info-card{
   padding:22px 20px;
-  border:1px solid #3A3548;
+  border:1px solid #4A4258;
   border-radius:18px;
-  background:#1D1A2A;
+  background:#221E2E;
   text-align:center;
 }
 .info-card h3{
   margin:0 0 8px;
   font-family:'Frank Ruhl Libre',serif;
   font-weight:500;
-  font-size:22px;
-  color:#D9A35B;
+  font-size:24px;
+  color:#E8B86A;
 }
 .about-ziv{
   max-width:1200px;
@@ -462,13 +468,16 @@ a:hover{color:#F0C98A}
   justify-content:center;
   gap:16px 28px;
 }
-.site-footer a{text-decoration:none}
+.site-footer a{
+  text-decoration:none;
+  font-size:18px;
+}
 .nowrap{white-space:nowrap}
 .hero-kicker{
   margin:0;
   font-family:'Frank Ruhl Libre',serif;
-  font-size:22px;
-  color:#D9A35B;
+  font-size:24px;
+  color:#E8B86A;
   line-height:1.4;
 }
 .next-workshop,
@@ -484,7 +493,8 @@ a:hover{color:#F0C98A}
   padding:22px 24px;
   border:1px solid #D9A35B;
   border-radius:18px;
-  background:#1D1A2A;
+  background:#221E2E;
+  box-shadow:0 0 0 1px rgba(217,163,91,.12), 0 12px 32px rgba(217,163,91,.08);
 }
 .next-workshop-card{grid-template-columns:repeat(2,minmax(0,1fr))}
 .hero-copy .next-workshop-card{margin-top:4px}
@@ -495,20 +505,21 @@ a:hover{color:#F0C98A}
 .fact-item strong{
   display:block;
   margin-bottom:4px;
-  color:#D9A35B;
-  font-weight:500;
+  color:#E8B86A;
+  font-weight:600;
+  font-size:18px;
 }
 .fact-item span,
 .facts-bar-card span{
-  color:#D6CEC1;
-  font-size:16px;
-  line-height:1.55;
+  color:#F4EEE4;
+  font-size:18px;
+  line-height:1.6;
 }
 .hero-note{
   margin:0;
-  font-size:15px;
-  line-height:1.7;
-  color:#B8AE9F;
+  font-size:18px;
+  line-height:1.75;
+  color:#E8DCCB;
 }
 .badge-grid,
 .fit-grid,
@@ -527,20 +538,20 @@ a:hover{color:#F0C98A}
 .fit-item,
 .event-card{
   padding:18px 18px;
-  border:1px solid #3A3548;
+  border:1px solid #4A4258;
   border-radius:16px;
-  background:#1D1A2A;
-  color:#D6CEC1;
-  font-size:16px;
-  line-height:1.65;
+  background:#221E2E;
+  color:#F4EEE4;
+  font-size:17.5px;
+  line-height:1.75;
 }
 .event-card h3,
 .fit-item h3{
   margin:0;
   font-family:'Frank Ruhl Libre',serif;
   font-weight:500;
-  font-size:22px;
-  color:#EDE6DA;
+  font-size:24px;
+  color:#F7F1E6;
 }
 .gift-box{
   max-width:1200px;
@@ -551,7 +562,8 @@ a:hover{color:#F0C98A}
   padding:28px 26px;
   border:1px solid #D9A35B;
   border-radius:20px;
-  background:#1D1A2A;
+  background:#221E2E;
+  box-shadow:0 12px 32px rgba(217,163,91,.08);
   display:flex;
   flex-wrap:wrap;
   gap:16px 24px;
@@ -565,17 +577,17 @@ a:hover{color:#F0C98A}
   gap:12px;
 }
 .faq details{
-  border:1px solid #3A3548;
+  border:1px solid #4A4258;
   border-radius:16px;
-  background:#1D1A2A;
+  background:#221E2E;
 }
 .faq summary{
   cursor:pointer;
   padding:18px 20px;
   font-family:'Frank Ruhl Libre',serif;
-  font-size:20px;
+  font-size:22px;
   line-height:1.4;
-  color:#EDE6DA;
+  color:#F7F1E6;
   list-style:none;
 }
 .faq summary::-webkit-details-marker{display:none}
@@ -591,9 +603,9 @@ a:hover{color:#F0C98A}
 .faq details .faq-body{
   margin:0;
   padding:0 20px 18px;
-  color:#D6CEC1;
-  font-size:16px;
-  line-height:1.75;
+  color:#F4EEE4;
+  font-size:18px;
+  line-height:1.8;
 }
 .faq summary:focus-visible{
   outline:2px solid #D9A35B;
@@ -605,6 +617,99 @@ a:hover{color:#F0C98A}
   flex-wrap:wrap;
   justify-content:center;
   gap:12px 22px;
+  font-size:18px;
+}
+.story-block{
+  max-width:1200px;
+  margin:0 auto;
+  padding:36px 24px;
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(240px,0.85fr);
+  gap:28px 40px;
+  align-items:center;
+}
+.story-block.reverse{
+  grid-template-columns:minmax(240px,0.85fr) minmax(0,1.15fr);
+}
+.story-block.reverse .story-copy{order:2}
+.story-block.reverse .story-media{order:1}
+.story-copy{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+.story-copy .section-title{margin-bottom:4px}
+.story-media,
+.story-media figure{
+  margin:0;
+}
+.story-media img,
+.story-media-pair img{
+  width:100%;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  object-position:center;
+  border-radius:18px;
+  border:1px solid #4A4258;
+  display:block;
+  background:#221E2E;
+}
+.story-media figcaption,
+.story-media-pair figcaption{
+  margin:10px 0 0;
+  color:#E8DCCB;
+  font-size:17.5px;
+  line-height:1.6;
+  text-align:center;
+}
+.story-media-pair{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+.story-video{
+  width:min(280px,100%);
+  margin-top:8px;
+  margin-inline:auto;
+}
+.practical-section{
+  max-width:1200px;
+  margin:0 auto;
+  padding:36px 24px 28px;
+}
+.practical-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+}
+.practical-card{
+  padding:24px 22px;
+  border:1px solid #4A4258;
+  border-radius:18px;
+  background:#221E2E;
+}
+.practical-card.featured,
+.practical-card:last-child{
+  grid-column:1 / -1;
+}
+.practical-card.featured{
+  border-color:#D9A35B;
+  background:#262033;
+  box-shadow:0 0 0 1px rgba(217,163,91,.16), 0 14px 34px rgba(217,163,91,.1);
+}
+.practical-card h3{
+  margin:0 0 10px;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:26px;
+  line-height:1.3;
+  color:#E8B86A;
+}
+.practical-card p{
+  margin:0;
+  color:#F4EEE4;
+  font-size:18px;
+  line-height:1.8;
 }
 
 @media (max-width:900px){
@@ -623,6 +728,16 @@ a:hover{color:#F0C98A}
   .atmosphere-layout{grid-template-columns:1fr;justify-items:center}
   .portrait-video-card{width:min(280px,100%)}
   .atmosphere-photos{width:100%}
+  .story-block,
+  .story-block.reverse{
+    grid-template-columns:1fr;
+    gap:22px;
+  }
+  .story-block.reverse .story-copy,
+  .story-block.reverse .story-media{order:unset}
+  .story-media{max-width:420px;margin-inline:auto;width:100%}
+  .story-media-pair{max-width:640px;margin-inline:auto;width:100%}
+  .practical-grid{grid-template-columns:1fr}
 }
 
 @media (max-width:640px){
@@ -631,11 +746,21 @@ a:hover{color:#F0C98A}
     text-align:center;
     padding:20px 16px !important;
   }
+  .page-shell{
+    font-size:18px;
+  }
+  .lead{font-size:18px}
+  .muted,
+  .badge-item,
+  .fit-item,
+  .benefit-item{font-size:17.5px}
   .hero,
   .path-section,
   .about-block,
   .gallery-section,
   .atmosphere-section,
+  .story-block,
+  .practical-section,
   .about-ziv,
   .closing-cta,
   .next-workshop,
@@ -646,13 +771,32 @@ a:hover{color:#F0C98A}
     padding-right:16px !important;
   }
   .hero{padding-top:8px;padding-bottom:16px;gap:20px}
-  .eyebrow{letter-spacing:2px}
+  .eyebrow{letter-spacing:2px;font-size:15px}
   .hero-copy .display{font-size:clamp(40px,12vw,56px)}
   .hero-copy .display-long{font-size:clamp(32px,9vw,44px)}
   .hero-image,
   .hero-image.product-shot{height:240px}
   .hero-image.pos-portrait{height:340px}
   .hero-portrait{max-width:240px}
+  .page-shell .section-title,
+  .page-shell .path-heading{
+    font-size:30px !important;
+  }
+  .page-shell article.step-card,
+  .page-shell article.practical-card,
+  .page-shell article.event-card,
+  .page-shell article.soft-card,
+  .page-shell article.info-card{
+    padding:22px 18px !important;
+  }
+  .story-media-pair{grid-template-columns:1fr;gap:16px;max-width:420px}
+  .practical-card h3{font-size:24px}
+  .practical-card p{font-size:17.5px}
+  .hero-note,
+  .fact-item strong,
+  .story-media figcaption,
+  .story-media-pair figcaption,
+  .portrait-video-card figcaption{font-size:17.5px}
   .path-grid,
   .product-grid,
   .benefit-grid,
@@ -666,20 +810,19 @@ a:hover{color:#F0C98A}
   .gallery-grid{grid-template-columns:1fr}
   .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .atmosphere-photos{gap:10px}
-  .path-heading{font-size:24px !important}
+  .path-heading{font-size:30px !important}
   .card,
   .path-card,
   .product-card{padding:0 !important}
   .card-media{height:200px}
   .card-body{padding:0 18px 20px}
   .card-body h3,
-  .card h3{font-size:24px}
-  .btn{width:100%;align-self:stretch}
+  .card h3{font-size:26px}
+  .btn{width:100%;align-self:stretch;font-size:18px}
   .cta-row{width:100%}
   .about-ziv img{height:320px;max-width:none}
-  .section-title{font-size:28px !important}
   .gift-box-inner{padding:22px 18px}
-  .faq summary{font-size:18px}
+  .faq summary{font-size:20px}
 }
 
 @media (prefers-reduced-motion:reduce){
