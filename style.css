@@ -13,3 +13,445 @@ a:hover{color:#F0C98A}
   h2{font-size:28px !important}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.world:hover{transform:none}}
+
+/* Orgonite hub + custom order pages */
+.page-shell{
+  background:#15131F;
+  color:#EDE6DA;
+  font-family:'Heebo',sans-serif;
+  min-height:100vh;
+}
+.site-header{
+  max-width:1200px;
+  margin:0 auto;
+  padding:28px 24px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+}
+.brand{
+  font-family:'Frank Ruhl Libre',serif;
+  font-size:28px;
+  color:#EDE6DA;
+  text-decoration:none;
+}
+.brand:hover{color:#F4EEE4}
+.header-back{
+  text-decoration:none;
+  font-size:16px;
+}
+.wrap{
+  max-width:1200px;
+  margin:0 auto;
+  padding-left:24px;
+  padding-right:24px;
+}
+.eyebrow{
+  margin:0;
+  font-size:15px;
+  letter-spacing:4px;
+  color:#B8AE9F;
+}
+.display{
+  margin:0;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:clamp(40px,6vw,68px);
+  line-height:1.12;
+}
+.section-title{
+  margin:0 0 20px;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:clamp(28px,4vw,36px);
+  line-height:1.25;
+}
+.lead{
+  margin:0;
+  font-size:18px;
+  line-height:1.8;
+  color:#D6CEC1;
+}
+.muted{
+  margin:0;
+  font-size:16px;
+  line-height:1.75;
+  color:#B8AE9F;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  padding:10px 26px;
+  border-radius:999px;
+  text-decoration:none;
+  font-weight:500;
+  font-size:16px;
+  line-height:1.3;
+  text-align:center;
+  transition:background .2s,color .2s,border-color .2s,transform .2s,box-shadow .2s;
+}
+.btn-gold{
+  background:#D9A35B;
+  color:#15131F;
+  border:1px solid #D9A35B;
+}
+.btn-gold:hover{
+  background:#F0C98A;
+  border-color:#F0C98A;
+  color:#15131F;
+  transform:translateY(-1px);
+  box-shadow:0 8px 20px rgba(217,163,91,.22);
+}
+.btn-outline{
+  background:transparent;
+  color:#D9A35B;
+  border:1px solid #D9A35B;
+}
+.btn-outline:hover{
+  background:#D9A35B;
+  color:#15131F;
+  transform:translateY(-1px);
+}
+.btn:focus-visible,
+.brand:focus-visible,
+.header-back:focus-visible,
+.jump-link:focus-visible,
+.site-footer a:focus-visible{
+  outline:2px solid #D9A35B;
+  outline-offset:3px;
+}
+.hero{
+  max-width:1200px;
+  margin:0 auto;
+  padding:20px 24px 28px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:32px 40px;
+  align-items:center;
+}
+.hero-copy{
+  flex:1 1 420px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.hero-copy .display{font-size:clamp(44px,6vw,72px)}
+.hero-image{
+  flex:1 1 320px;
+  width:100%;
+  max-width:520px;
+  height:320px;
+  object-fit:cover;
+  object-position:center 32%;
+  border-radius:18px;
+  border:1px solid #3A3548;
+  display:block;
+}
+.hero-image.product-shot{
+  object-fit:contain;
+  background:#fff;
+  height:300px;
+  padding:12px;
+}
+.jump-link{
+  align-self:flex-start;
+  font-size:16px;
+  text-decoration:none;
+}
+.cta-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  align-items:center;
+}
+.path-section{
+  max-width:1200px;
+  margin:0 auto;
+  padding:8px 24px 28px;
+}
+.path-section + .path-section{padding-top:12px}
+.path-heading{
+  margin:0 0 16px;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:28px;
+  color:#D9A35B;
+}
+.path-grid,
+.product-grid,
+.material-grid,
+.info-grid,
+.step-grid,
+.benefit-grid{
+  display:grid;
+  gap:20px;
+}
+.path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.material-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.info-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.step-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:0;
+  overflow:hidden;
+  border:1px solid #3A3548;
+  border-radius:20px;
+  background:#1D1A2A;
+  transition:border-color .25s,transform .25s,box-shadow .25s;
+}
+.card:hover{
+  border-color:#D9A35B;
+  transform:translateY(-4px);
+  box-shadow:0 16px 36px rgba(0,0,0,.28);
+}
+.card-media{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+  background:#15131F;
+}
+.card-media.pos-top,
+.gallery-grid img.pos-top{object-position:center 18%}
+.card-media.pos-pyramid,
+.gallery-grid img.pos-pyramid{object-position:center 58%}
+.card-media.pos-workshop{object-position:center 62%}
+.card-media.contain{
+  object-fit:contain;
+  background:#f7f4ee;
+  padding:10px;
+}
+.card-body{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  padding:0 24px 24px;
+  flex:1;
+}
+.card-body h3,
+.card h3{
+  margin:0;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:26px;
+  line-height:1.25;
+  color:#EDE6DA;
+}
+.card .btn{margin-top:auto;align-self:flex-start}
+.soft-card{
+  padding:24px 22px;
+  border:1px solid #3A3548;
+  border-radius:18px;
+  background:#1D1A2A;
+}
+.soft-card h3{
+  margin:0 0 8px;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:22px;
+  color:#D9A35B;
+}
+.about-block{
+  max-width:1200px;
+  margin:0 auto;
+  padding:36px 24px 28px;
+}
+.about-block .lead + .lead{margin-top:16px}
+.benefit-item{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  padding:18px 18px;
+  border:1px solid #3A3548;
+  border-radius:16px;
+  background:#1D1A2A;
+  color:#D6CEC1;
+  font-size:16px;
+  line-height:1.65;
+}
+.benefit-item::before{
+  content:"";
+  flex:0 0 8px;
+  width:8px;
+  height:8px;
+  margin-top:8px;
+  border-radius:50%;
+  background:#D9A35B;
+}
+.gallery-section{
+  max-width:1200px;
+  margin:0 auto;
+  padding:20px 24px 80px;
+}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+}
+.gallery-grid img{
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  border-radius:14px;
+  border:1px solid #3A3548;
+  display:block;
+  background:#1D1A2A;
+  transition:transform .25s,border-color .25s;
+}
+.gallery-grid img:hover{
+  transform:translateY(-3px);
+  border-color:#D9A35B;
+}
+.step-card{
+  position:relative;
+  padding:24px 20px 22px;
+  border:1px solid #3A3548;
+  border-radius:18px;
+  background:#1D1A2A;
+}
+.step-num{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:36px;
+  height:36px;
+  margin-bottom:12px;
+  border-radius:50%;
+  background:#D9A35B;
+  color:#15131F;
+  font-weight:500;
+  font-size:16px;
+}
+.step-card h3{
+  margin:0 0 8px;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:22px;
+}
+.info-card{
+  padding:22px 20px;
+  border:1px solid #3A3548;
+  border-radius:18px;
+  background:#1D1A2A;
+  text-align:center;
+}
+.info-card h3{
+  margin:0 0 8px;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:22px;
+  color:#D9A35B;
+}
+.about-ziv{
+  max-width:1200px;
+  margin:0 auto;
+  padding:12px 24px 36px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:28px;
+  align-items:center;
+}
+.about-ziv img{
+  flex:1 1 280px;
+  width:100%;
+  max-width:420px;
+  height:420px;
+  object-fit:cover;
+  object-position:center 28%;
+  border-radius:18px;
+  border:1px solid #3A3548;
+  display:block;
+}
+.about-ziv-copy{
+  flex:1 1 360px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.closing-cta{
+  max-width:900px;
+  margin:0 auto;
+  padding:20px 24px 72px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:18px;
+}
+.site-footer{
+  border-top:1px solid #2C2838;
+  padding:40px 24px;
+  text-align:center;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:16px 28px;
+}
+.site-footer a{text-decoration:none}
+
+@media (max-width:900px){
+  .step-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .material-grid,
+  .info-grid{grid-template-columns:1fr}
+  .hero-image,
+  .hero-image.product-shot{max-width:none;height:280px}
+}
+
+@media (max-width:640px){
+  .site-header{
+    justify-content:center !important;
+    text-align:center;
+    padding:20px 16px !important;
+  }
+  .hero,
+  .path-section,
+  .about-block,
+  .gallery-section,
+  .about-ziv,
+  .closing-cta,
+  .wrap{
+    padding-left:16px !important;
+    padding-right:16px !important;
+  }
+  .hero{padding-top:8px;padding-bottom:16px;gap:20px}
+  .hero-copy .display{font-size:clamp(40px,12vw,56px)}
+  .hero-image,
+  .hero-image.product-shot{height:240px}
+  .path-grid,
+  .product-grid,
+  .benefit-grid,
+  .step-grid,
+  .gallery-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .path-heading{font-size:24px !important}
+  .card,
+  .path-card,
+  .product-card{padding:0 !important}
+  .card-media{height:200px}
+  .card-body{padding:0 18px 20px}
+  .card-body h3,
+  .card h3{font-size:24px}
+  .btn{width:100%;align-self:stretch}
+  .cta-row{width:100%}
+  .about-ziv img{height:320px;max-width:none}
+  .section-title{font-size:28px !important}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .btn,
+  .card,
+  .gallery-grid img{transition:none}
+  .btn-gold:hover,
+  .btn-outline:hover,
+  .card:hover,
+  .gallery-grid img:hover{transform:none}
+}
