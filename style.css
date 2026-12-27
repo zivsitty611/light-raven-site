@@ -140,6 +140,7 @@ a:hover{color:#F0C98A}
   gap:14px;
 }
 .hero-copy .display{font-size:clamp(44px,6vw,72px)}
+.hero-copy .display-long{font-size:clamp(34px,4.8vw,56px)}
 .hero-image{
   flex:1 1 320px;
   width:100%;
@@ -156,6 +157,28 @@ a:hover{color:#F0C98A}
   background:#fff;
   height:300px;
   padding:12px;
+}
+.hero-image.pos-portrait{
+  height:420px;
+  object-fit:cover;
+  object-position:center 28%;
+}
+.hero-portrait{
+  flex:0 1 280px;
+  width:100%;
+  max-width:280px;
+  margin-inline:auto;
+}
+.hero-loop,
+.portrait-video-card video{
+  width:100%;
+  aspect-ratio:9/16;
+  height:auto;
+  object-fit:cover;
+  border-radius:18px;
+  border:1px solid #3A3548;
+  display:block;
+  background:#1D1A2A;
 }
 .jump-link{
   align-self:flex-start;
@@ -311,6 +334,48 @@ a:hover{color:#F0C98A}
 .gallery-grid img:hover{
   transform:translateY(-3px);
   border-color:#D9A35B;
+}
+.gallery-grid.portrait img,
+.atmosphere-photos img{
+  aspect-ratio:3/4;
+  object-fit:cover;
+  object-position:center;
+}
+.atmosphere-section{
+  max-width:1200px;
+  margin:0 auto;
+  padding:20px 24px 36px;
+}
+.atmosphere-layout{
+  display:grid;
+  grid-template-columns:minmax(220px,280px) minmax(0,1fr);
+  gap:20px;
+  align-items:start;
+}
+.portrait-video-card{
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+.portrait-video-card figcaption{
+  margin:0;
+  color:#B8AE9F;
+  font-size:15px;
+  line-height:1.5;
+  text-align:center;
+}
+.atmosphere-photos{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+.atmosphere-photos img{
+  width:100%;
+  border-radius:14px;
+  border:1px solid #3A3548;
+  display:block;
+  background:#1D1A2A;
 }
 .step-card{
   position:relative;
@@ -554,6 +619,10 @@ a:hover{color:#F0C98A}
   .next-workshop-card{grid-template-columns:1fr}
   .hero-image,
   .hero-image.product-shot{max-width:none;height:280px}
+  .hero-image.pos-portrait{height:360px}
+  .atmosphere-layout{grid-template-columns:1fr;justify-items:center}
+  .portrait-video-card{width:min(280px,100%)}
+  .atmosphere-photos{width:100%}
 }
 
 @media (max-width:640px){
@@ -566,6 +635,7 @@ a:hover{color:#F0C98A}
   .path-section,
   .about-block,
   .gallery-section,
+  .atmosphere-section,
   .about-ziv,
   .closing-cta,
   .next-workshop,
@@ -578,8 +648,11 @@ a:hover{color:#F0C98A}
   .hero{padding-top:8px;padding-bottom:16px;gap:20px}
   .eyebrow{letter-spacing:2px}
   .hero-copy .display{font-size:clamp(40px,12vw,56px)}
+  .hero-copy .display-long{font-size:clamp(32px,9vw,44px)}
   .hero-image,
   .hero-image.product-shot{height:240px}
+  .hero-image.pos-portrait{height:340px}
+  .hero-portrait{max-width:240px}
   .path-grid,
   .product-grid,
   .benefit-grid,
@@ -592,6 +665,7 @@ a:hover{color:#F0C98A}
   .facts-bar-card,
   .gallery-grid{grid-template-columns:1fr}
   .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .atmosphere-photos{gap:10px}
   .path-heading{font-size:24px !important}
   .card,
   .path-card,
@@ -611,7 +685,8 @@ a:hover{color:#F0C98A}
 @media (prefers-reduced-motion:reduce){
   .btn,
   .card,
-  .gallery-grid img{transition:none}
+  .gallery-grid img,
+  .atmosphere-photos img{transition:none}
   .btn-gold:hover,
   .btn-outline:hover,
   .card:hover,
