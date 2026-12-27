@@ -224,7 +224,8 @@ a:hover{color:#F0C98A}
 .gallery-grid img.pos-top{object-position:center 18%}
 .card-media.pos-pyramid,
 .gallery-grid img.pos-pyramid{object-position:center 58%}
-.card-media.pos-workshop{object-position:center 62%}
+.card-media.pos-workshop,
+.hero-image.pos-workshop{object-position:center 62%}
 .card-media.contain{
   object-fit:contain;
   background:#f7f4ee;
@@ -397,11 +398,160 @@ a:hover{color:#F0C98A}
   gap:16px 28px;
 }
 .site-footer a{text-decoration:none}
+.nowrap{white-space:nowrap}
+.hero-kicker{
+  margin:0;
+  font-family:'Frank Ruhl Libre',serif;
+  font-size:22px;
+  color:#D9A35B;
+  line-height:1.4;
+}
+.next-workshop,
+.facts-bar{
+  max-width:1200px;
+  margin:0 auto 8px;
+  padding:0 24px 8px;
+}
+.next-workshop-card,
+.facts-bar-card{
+  display:grid;
+  gap:14px 20px;
+  padding:22px 24px;
+  border:1px solid #D9A35B;
+  border-radius:18px;
+  background:#1D1A2A;
+}
+.next-workshop-card{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hero-copy .next-workshop-card{margin-top:4px}
+.facts-bar-card{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  text-align:center;
+}
+.fact-item strong{
+  display:block;
+  margin-bottom:4px;
+  color:#D9A35B;
+  font-weight:500;
+}
+.fact-item span,
+.facts-bar-card span{
+  color:#D6CEC1;
+  font-size:16px;
+  line-height:1.55;
+}
+.hero-note{
+  margin:0;
+  font-size:15px;
+  line-height:1.7;
+  color:#B8AE9F;
+}
+.badge-grid,
+.fit-grid,
+.event-grid,
+.model-grid,
+.step-grid.six{
+  display:grid;
+  gap:16px;
+}
+.badge-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.fit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.event-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.model-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.step-grid.six{grid-template-columns:repeat(3,minmax(0,1fr))}
+.badge-item,
+.fit-item,
+.event-card{
+  padding:18px 18px;
+  border:1px solid #3A3548;
+  border-radius:16px;
+  background:#1D1A2A;
+  color:#D6CEC1;
+  font-size:16px;
+  line-height:1.65;
+}
+.event-card h3,
+.fit-item h3{
+  margin:0;
+  font-family:'Frank Ruhl Libre',serif;
+  font-weight:500;
+  font-size:22px;
+  color:#EDE6DA;
+}
+.gift-box{
+  max-width:1200px;
+  margin:8px auto 12px;
+  padding:0 24px;
+}
+.gift-box-inner{
+  padding:28px 26px;
+  border:1px solid #D9A35B;
+  border-radius:20px;
+  background:#1D1A2A;
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px 24px;
+  align-items:center;
+  justify-content:space-between;
+}
+.gift-box-inner p{margin:0;max-width:640px}
+.faq{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.faq details{
+  border:1px solid #3A3548;
+  border-radius:16px;
+  background:#1D1A2A;
+}
+.faq summary{
+  cursor:pointer;
+  padding:18px 20px;
+  font-family:'Frank Ruhl Libre',serif;
+  font-size:20px;
+  line-height:1.4;
+  color:#EDE6DA;
+  list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"＋";
+  float:left;
+  color:#D9A35B;
+  font-family:'Heebo',sans-serif;
+}
+.faq details[open] summary{color:#D9A35B}
+.faq details[open] summary::after{content:"－"}
+.faq details p,
+.faq details .faq-body{
+  margin:0;
+  padding:0 20px 18px;
+  color:#D6CEC1;
+  font-size:16px;
+  line-height:1.75;
+}
+.faq summary:focus-visible{
+  outline:2px solid #D9A35B;
+  outline-offset:3px;
+  border-radius:12px;
+}
+.closing-links{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px 22px;
+}
 
 @media (max-width:900px){
-  .step-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step-grid,
+  .step-grid.six,
+  .badge-grid,
+  .model-grid,
+  .event-grid,
+  .facts-bar-card{grid-template-columns:repeat(2,minmax(0,1fr))}
   .material-grid,
-  .info-grid{grid-template-columns:1fr}
+  .info-grid,
+  .next-workshop-card{grid-template-columns:1fr}
   .hero-image,
   .hero-image.product-shot{max-width:none;height:280px}
 }
@@ -418,11 +568,15 @@ a:hover{color:#F0C98A}
   .gallery-section,
   .about-ziv,
   .closing-cta,
+  .next-workshop,
+  .facts-bar,
+  .gift-box,
   .wrap{
     padding-left:16px !important;
     padding-right:16px !important;
   }
   .hero{padding-top:8px;padding-bottom:16px;gap:20px}
+  .eyebrow{letter-spacing:2px}
   .hero-copy .display{font-size:clamp(40px,12vw,56px)}
   .hero-image,
   .hero-image.product-shot{height:240px}
@@ -430,6 +584,12 @@ a:hover{color:#F0C98A}
   .product-grid,
   .benefit-grid,
   .step-grid,
+  .step-grid.six,
+  .badge-grid,
+  .fit-grid,
+  .event-grid,
+  .model-grid,
+  .facts-bar-card,
   .gallery-grid{grid-template-columns:1fr}
   .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .path-heading{font-size:24px !important}
@@ -444,6 +604,8 @@ a:hover{color:#F0C98A}
   .cta-row{width:100%}
   .about-ziv img{height:320px;max-width:none}
   .section-title{font-size:28px !important}
+  .gift-box-inner{padding:22px 18px}
+  .faq summary{font-size:18px}
 }
 
 @media (prefers-reduced-motion:reduce){
