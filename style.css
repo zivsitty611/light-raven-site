@@ -937,6 +937,28 @@ a:hover{color:#F6D7A2}
   max-width:38em;
   margin-inline:auto;
 }
+.custom-closing-photo{
+  max-width:1200px;
+  margin:0 auto;
+  padding:8px 24px 12px;
+}
+.custom-closing-photo img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  object-position:center 22%;
+  border-radius:18px;
+  border:1px solid rgba(232,184,106,.4);
+  box-shadow:0 18px 46px rgba(0,0,0,.35);
+}
+@media (min-width:641px){
+  .custom-closing-photo img{
+    width:calc((100% - 20px) / 2);
+    margin-inline:auto;
+  }
+}
 .closing-cta{
   max-width:900px;
   margin:0 auto;
@@ -1670,9 +1692,6 @@ body.lightbox-open{
   font-size:4rem;
   line-height:1.15;
 }
-#about-orgonite .orgonite-what-is-photo{
-  margin:0 auto 22px;
-}
 .path-jump{
   display:flex;
   flex-wrap:wrap;
@@ -1872,6 +1891,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .story-block,
   .practical-section,
   .about-ziv-intro,
+  .custom-closing-photo,
   .closing-cta,
   .next-workshop,
   .facts-bar,
