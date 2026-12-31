@@ -178,6 +178,30 @@ a:hover{color:#F6D7A2}
 .world-intro .display{
   font-size:clamp(42px,8vw,68px);
 }
+.orgonite-what-is{
+  max-width:760px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.orgonite-what-is .section-title{
+  margin:22px 0 16px;
+}
+.orgonite-what-is .lead{
+  max-width:34em;
+}
+.orgonite-what-is-photo{
+  width:min(420px,100%);
+  height:auto;
+  aspect-ratio:4/5;
+  object-fit:cover;
+  object-position:center 30%;
+  border-radius:18px;
+  border:1px solid rgba(232,184,106,.4);
+  box-shadow:0 18px 46px rgba(0,0,0,.35);
+  display:block;
+}
 .orgonite-paths{
   max-width:1200px;
   margin:0 auto;
