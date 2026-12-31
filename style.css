@@ -1469,6 +1469,9 @@ body.lightbox-open{
   backdrop-filter:none;
   -webkit-backdrop-filter:none;
 }
+.orgonite-hero .hero-copy{
+  max-width:760px;
+}
 .orgonite-hero::after{content:none}
 #about-orgonite .orgonite-what-is-photo{
   margin:0 auto 22px;
@@ -1587,12 +1590,6 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
     -webkit-backdrop-filter:none;
   }
   .orgonite-open .path-fork{order:2}
-  .orgonite-hero .hero-image{
-    order:3;
-    width:calc(100% - 32px);
-    max-width:none;
-    margin:4px 16px 22px;
-  }
 }
 @media (min-width:641px) and (max-width:900px){
   .path-jump .btn{flex:1 1 220px}
