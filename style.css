@@ -1179,6 +1179,10 @@ body.lightbox-open{
   object-fit:cover;
   object-position:center 40%;
 }
+.world img.process-card{
+  object-fit:cover;
+  object-position:center 25%;
+}
 .world h3{
   margin:0 28px;
   font-family:'Bellefair','Frank Ruhl Libre',serif;
