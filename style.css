@@ -1473,6 +1473,9 @@ body.lightbox-open{
   max-width:760px;
 }
 .orgonite-hero::after{content:none}
+#about-orgonite{
+  scroll-margin-top:16px;
+}
 #about-orgonite .orgonite-what-is-photo{
   margin:0 auto 22px;
 }
@@ -1481,6 +1484,22 @@ body.lightbox-open{
   flex-wrap:wrap;
   gap:12px;
   margin-top:4px;
+}
+.path-about-link{
+  flex:1 0 100%;
+  margin-top:2px;
+  color:#E8C48A;
+  font-size:1.15rem;
+  line-height:1.4;
+  text-align:center;
+  text-decoration:underline;
+  text-underline-offset:4px;
+  text-decoration-thickness:1px;
+}
+.path-about-link:hover{color:#F6D7A2}
+.path-about-link:focus-visible{
+  outline:2px solid #E8B86A;
+  outline-offset:3px;
 }
 .path-fork{
   max-width:1200px;
