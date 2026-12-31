@@ -1129,6 +1129,10 @@ body.lightbox-open{
   object-fit:cover;
   object-position:center 35%;
 }
+.world img.rebirthing-card{
+  object-fit:cover;
+  object-position:center 30%;
+}
 .world h3{
   margin:0 28px;
   font-family:'Frank Ruhl Libre',serif;
