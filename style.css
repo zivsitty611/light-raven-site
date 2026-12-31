@@ -457,6 +457,27 @@ a:hover{color:#F6D7A2}
   color:#E8B86A;
   text-shadow:0 0 22px rgba(232,168,74,.18);
 }
+.path-panel .path-heading{
+  display:block;
+  white-space:nowrap;
+}
+.path-panel .path-heading::before{
+  content:none;
+  display:none;
+}
+.path-panel .path-heading .path-num{
+  margin-inline-end:8px;
+  vertical-align:middle;
+}
+.path-panel .path-heading::after{
+  content:"";
+  display:block;
+  width:76px;
+  height:1px;
+  margin:10px 0 0;
+  background:linear-gradient(to left,#F0C98A,rgba(240,201,138,0));
+  box-shadow:0 0 12px rgba(232,168,74,.55);
+}
 .path-grid,
 .product-grid,
 .material-grid,
@@ -1739,6 +1760,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .hero-portrait{max-width:240px}
   .page-shell .section-title,
   .page-shell .path-heading{font-size:32px !important}
+  .page-shell .path-panel .path-heading{font-size:23px !important}
   .page-shell .home-worlds .section-title{
     font-size:clamp(3.4rem, 13vw, 4.2rem) !important;
     letter-spacing:-0.02em;
@@ -1776,6 +1798,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .atmosphere-photos{gap:10px}
   .path-heading{font-size:32px !important}
+  .path-panel .path-heading{font-size:23px !important}
   .card,
   .path-card,
   .product-card{padding:0 !important}
