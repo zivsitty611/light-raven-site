@@ -1222,9 +1222,6 @@ body.lightbox-open{
   line-height:1.55;
   color:#E8B86A;
 }
-.home-intro .home-intro-lead{
-  text-wrap:wrap;
-}
 .home-intro-ornament{
   display:flex;
   align-items:center;
@@ -1479,10 +1476,11 @@ body.lightbox-open{
 .orgonite-hero .hero-copy,
 .orgonite-intro-copy{
   width:100%;
-  max-width:min(100%,40em);
+  max-width:none;
   margin-inline:auto;
   align-items:center;
   text-align:center;
+  padding-inline:0;
 }
 .orgonite-intro-copy .home-kicker,
 .orgonite-intro-copy .display,
@@ -1497,7 +1495,7 @@ body.lightbox-open{
   text-align:center;
 }
 .orgonite-intro-copy .home-intro-lead{
-  text-wrap:balance;
+  text-wrap:wrap;
 }
 .orgonite-intro-copy .home-intro-lead ~ .home-intro-lead{
   color:#F4EEE4;
@@ -1631,16 +1629,6 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   font-weight:400;
 }
 .display,.section-title,.path-heading,h1,h2,h3{overflow-wrap:break-word}
-h1,h2,h3,.display,.section-title,.path-heading,.path-sub,.benefit-item,.badge-item,.fit-item,.world h3,.world p,figcaption,.home-intro-lead,.accent-line{
-  text-wrap:balance;
-}
-p,.lead,.muted,.home-intro-copy p,.practical-card p,.step-card p{
-  text-wrap:pretty;
-}
-br.br-m{display:none}
-@media (max-width:700px){
-  br.br-m{display:revert}
-}
 @media (max-width:900px){
   .orgonite-open{
     display:flex;
