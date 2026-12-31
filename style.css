@@ -923,6 +923,27 @@ a:hover{color:#F6D7A2}
   margin:0.12rem 0 0;
   line-height:1.45;
 }
+.workshop-steps .step-part + .step-part{
+  margin-top:1.75rem;
+}
+.workshop-steps .step-part-title{
+  margin:0 0 0.9rem;
+  font-family:'Heebo',sans-serif;
+  font-weight:600;
+  font-size:1.2rem;
+  line-height:1.35;
+  color:#E8B86A;
+}
+.workshop-steps .step-list h3{
+  font-size:1.5rem;
+  line-height:1.35;
+}
+.workshop-steps .step-list .muted{
+  margin-top:0.28rem;
+  font-size:1.25rem;
+  line-height:1.55;
+  color:#F4EEE4;
+}
 .about-ziv-intro{
   text-align:center;
 }
@@ -1938,6 +1959,9 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
     font-size:1.3rem;
     line-height:1.45;
   }
+  .workshop-steps .step-part-title{font-size:1.15rem}
+  .workshop-steps .step-list h3{font-size:1.4rem}
+  .workshop-steps .step-list .muted{font-size:1.2rem}
   .story-media-pair{grid-template-columns:1fr;gap:16px;max-width:420px}
   .practical-card h3{font-size:26px}
   .practical-card p,
