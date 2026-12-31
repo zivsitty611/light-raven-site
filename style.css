@@ -1486,7 +1486,7 @@ body.lightbox-open{
   margin-top:4px;
 }
 .path-about-link{
-  flex:1 0 100%;
+  width:100%;
   margin-top:2px;
   color:#E8C48A;
   font-size:1.15rem;
