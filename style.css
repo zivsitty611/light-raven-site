@@ -1212,6 +1212,9 @@ body.lightbox-open{
   color:#F4EEE4;
   text-align:center;
 }
+.orgonite-intro-copy .home-kicker{
+  line-height:1.3;
+}
 .home-intro-copy .home-intro-lead{
   font-family:'Bellefair','Frank Ruhl Libre',serif;
   font-weight:400;
@@ -1468,9 +1471,26 @@ body.lightbox-open{
   box-shadow:none;
   backdrop-filter:none;
   -webkit-backdrop-filter:none;
+  justify-content:center;
 }
-.orgonite-hero .hero-copy{
-  max-width:760px;
+.orgonite-hero .hero-copy,
+.orgonite-intro-copy{
+  max-width:min(34em,100%);
+  margin-inline:auto;
+  align-items:center;
+  text-align:center;
+}
+.orgonite-intro-copy .home-kicker,
+.orgonite-intro-copy .display{
+  width:100%;
+  text-align:center;
+}
+.orgonite-intro-copy .path-jump{
+  justify-content:center;
+  width:100%;
+}
+.orgonite-intro-copy .path-jump .btn{
+  flex:0 1 auto;
 }
 .orgonite-hero::after{content:none}
 #about-orgonite{
@@ -1590,6 +1610,16 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   font-weight:400;
 }
 .display,.section-title,.path-heading,h1,h2,h3{overflow-wrap:break-word}
+h1,h2,h3,.display,.section-title,.path-heading,.path-sub,.benefit-item,.badge-item,.fit-item,.world h3,.world p,figcaption,.home-intro-lead,.accent-line{
+  text-wrap:balance;
+}
+p,.lead,.muted,.home-intro-copy p,.practical-card p,.step-card p{
+  text-wrap:pretty;
+}
+br.br-m{display:none}
+@media (max-width:700px){
+  br.br-m{display:revert}
+}
 @media (max-width:900px){
   .orgonite-open{
     display:flex;
