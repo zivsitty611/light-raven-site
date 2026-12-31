@@ -1222,6 +1222,9 @@ body.lightbox-open{
   line-height:1.55;
   color:#E8B86A;
 }
+.home-intro .home-intro-lead{
+  text-wrap:wrap;
+}
 .home-intro-ornament{
   display:flex;
   align-items:center;
