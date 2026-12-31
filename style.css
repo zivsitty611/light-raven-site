@@ -641,7 +641,7 @@ a:hover{color:#F6D7A2}
 .card-media.pos-workshop,
 .hero-image.pos-workshop{
   object-fit:cover;
-  object-position:center 35%;
+  object-position:center 50%;
 }
 .card-media.contain{
   object-fit:contain;
