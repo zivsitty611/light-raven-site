@@ -612,8 +612,8 @@ a:hover{color:#F6D7A2}
   padding:6px 12px 4px;
   text-align:center;
   font-family:'Bellefair','Frank Ruhl Libre',serif;
-  font-size:22px;
-  line-height:1.35;
+  font-size:1.5rem;
+  line-height:1.45;
   color:#F7F1E6;
 }
 .fulfill-row p + p{
@@ -1935,8 +1935,8 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .material-grid .soft-card p{font-size:15.5px}
   .fulfill-row p{
     padding:4px 8px 2px;
-    font-size:20px;
-    line-height:1.4;
+    font-size:1.3rem;
+    line-height:1.45;
   }
   .story-media-pair{grid-template-columns:1fr;gap:16px;max-width:420px}
   .practical-card h3{font-size:26px}
