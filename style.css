@@ -3,6 +3,7 @@ html{
   scroll-behavior:smooth;
   -webkit-text-size-adjust:100%;
   background:#120e0b;
+  overflow-x:hidden;
   overflow-x:clip;
   scroll-padding-top:24px;
 }
@@ -16,6 +17,8 @@ body{
   background:transparent;
   position:relative;
   z-index:0;
+  overflow-x:hidden;
+  overflow-x:clip;
 }
 /* Feather texture sits behind a warm espresso veil, with amber light at the edges. */
 body::before{
@@ -1475,12 +1478,11 @@ body.lightbox-open{
 }
 .orgonite-hero .hero-copy,
 .orgonite-intro-copy{
-  width:100%;
-  max-width:none;
+  width:auto;
+  max-width:100%;
   margin-inline:auto;
   align-items:center;
   text-align:center;
-  padding-inline:0;
 }
 .orgonite-intro-copy .home-kicker,
 .orgonite-intro-copy .display,
