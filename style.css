@@ -473,14 +473,6 @@ a:hover{color:#F6D7A2}
   box-shadow:0 16px 40px rgba(0,0,0,.35),0 0 24px rgba(217,163,91,.12);
   display:block;
 }
-.hero-image.product-shot{
-  object-fit:contain;
-  background:
-    radial-gradient(circle at 50% 50%, rgba(212,175,95,.28), rgba(212,175,95,.08) 45%, rgba(0,0,0,0) 70%),
-    #16100c;
-  height:300px;
-  padding:16px;
-}
 .hero-image.pos-portrait{
   height:420px;
   object-fit:cover;
@@ -628,10 +620,6 @@ a:hover{color:#F6D7A2}
   border-inline-start:1px solid rgba(232,184,106,.5);
 }
 .info-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.info-grid-single{
-  grid-template-columns:minmax(0,360px);
-  justify-content:center;
-}
 .step-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card,
@@ -1810,8 +1798,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .material-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .info-grid,
   .next-workshop-card{grid-template-columns:1fr}
-  .hero-image,
-  .hero-image.product-shot{max-width:none;height:280px}
+  .hero-image{max-width:none;height:280px}
   .hero-image.pos-portrait{height:360px}
   .atmosphere-layout{grid-template-columns:1fr;justify-items:center}
   .portrait-video-card{width:min(280px,100%)}
@@ -1869,8 +1856,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .eyebrow{letter-spacing:2px;font-size:15px}
   .hero-copy .display{font-size:clamp(43px,12.5vw,60px)}
   .hero-copy .display-long{font-size:clamp(35px,9.5vw,48px)}
-  .hero-image,
-  .hero-image.product-shot{height:240px}
+  .hero-image{height:240px}
   .hero-image.pos-portrait{height:340px}
   .hero-portrait{max-width:240px}
   .page-shell .section-title,
