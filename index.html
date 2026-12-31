@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Frank+Ruhl+Libre:wght@400;500&family=Heebo:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 <div class="page-shell" dir="rtl">
@@ -41,11 +41,14 @@
 <section class="home-intro">
 <img class="home-portrait" src="images/ziv-wings.jpg" alt="זיו סיטי עם כנפיים שחורות">
 <div class="home-intro-copy">
-<p>אני זיו, אמנית, יוצרת ומנחה תהליכי התפתחות אישית. הסקרנות שלי כלפי נפש האדם, המסתורין של החיים והחוכמה שבטבע הובילה אותי לחקור את עולמות המיסטיקה והתודעה ולהתמקצע בהנחיית נשימה מעגלית (ריברסינג), אימון הוליסטי וכלים נוספים לעבודה עם הנפש.</p>
-<p>העורב, שתופס מקום מיוחד בחיי, מסמל עבורי חוכמה, טרנספורמציה ואת האומץ להתבונן במה שנסתר מעינינו. הוא מבטא את החיבור שלי בין אור לחושך ואת הסקרנות לגלות יופי גם במקומות בלתי צפויים.</p>
-<p>אני שואבת הרבה השראה מהטבע, מהחיות ומעולם הסמלים. דרך האמנות והיצירה אפשר להתחבר לאיכויות שאנחנו רוצים לטפח בתוכנו, לתת ביטוי לכוונות האישיות שלנו ולהכניס קצת יותר יופי, משמעות וקסם לחיים.</p>
-<p>החיבורים האלה מקבלים ביטוי בציורים, בקמעות ובאורגונייטים שאני יוצרת בידיי, בסדנאות יצירה, במפגשי נשימה ובתהליכי התפתחות אישית.</p>
-<p class="home-intro-invite">כאן ריכזתי את העולמות שאני יוצרת ופועלת בהם. אני מזמינה אתכם לשוטט ביניהם, להסתקרן ולגלות מה מדבר אליכם.</p>
+<p class="home-intro-lead">אני זיו, אמנית, יוצרת ומנחה תהליכי התפתחות אישית.</p>
+<div class="home-intro-ornament" aria-hidden="true"><span>✦</span></div>
+<p>הסקרנות שלי כלפי נפש האדם והחוכמה שבטבע הובילה אותי להתמקצע בהנחיית נשימה מעגלית (ריברסינג), אימון הוליסטי וכלים נוספים לעבודה עם הנפש.</p>
+<div class="home-intro-ornament" aria-hidden="true"><span>✦</span></div>
+<p>העורב מסמל עבורי חוכמה, טרנספורמציה ואת האומץ להתבונן במה שנסתר. הוא מבטא את החיבור שלי בין אור לחושך.</p>
+<div class="home-intro-ornament" aria-hidden="true"><span>✦</span></div>
+<p>אני שואבת השראה מהטבע, מהחיות ומעולם הסמלים, והחיבורים האלה מקבלים ביטוי בציורים, בקמעות ובאורגונייטים שאני יוצרת בידיי, בסדנאות, במפגשי נשימה ובתהליכי התפתחות אישית.</p>
+<p class="home-intro-invite">כאן ריכזתי את העולמות שלי. אני מזמינה אתכם לשוטט ביניהם ולגלות מה מדבר אליכם.</p>
 </div>
 </section>
 
@@ -77,12 +80,12 @@
 <a class="world" href="rebirthing.html">
 <img class="rebirthing-card" src="images/rebirthing-card-v4.jpg" alt="זיו יושבת בידיים פתוחות">
 <h3>טיפולי ריברסינג</h3>
-<p>נשימה מעגלית - אחד על אחד,<br>בקבוצה או במים.</p>
+<p class="rebirthing-card-desc">נשימה מעגלית -<br><span class="nowrap">אחד על אחד, בקבוצה או במים.</span></p>
 <span>היכנסו לעולם ←</span>
 </a>
 
 <a class="world" href="workshops.html">
-<img class="workshops-card" src="images/workshops-card.jpg?v=3" alt="זיו יושבת עם תוף ביורט">
+<img class="workshops-card" src="images/workshops-card.jpg?v=4" alt="זיו יושבת עם תוף ביורט">
 <h3 class="workshops-card-title">סדנאות התפתחות ואירועים</h3>
 <p>[תיאור קצר של הסדנאות]</p>
 <span>היכנסו לעולם ←</span>
@@ -99,6 +102,7 @@
 </section>
 
 <footer class="site-footer">
+<img class="footer-logo" src="images/logo-skull-star.png" alt="הלוגו של זיו סיטי" width="88" height="88">
 <p class="footer-invite">בואו נשמור על קשר</p>
 <nav class="footer-contact" aria-label="יצירת קשר">
 <a class="contact-icon contact-whatsapp" href="https://wa.me/972504611970" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.33 4.94L2 22l5.39-1.41a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.84C21.94 6.4 17.5 2 12.04 2zm5.76 14.05c-.24.68-1.4 1.25-1.94 1.33-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.2-4.93-4.39-.14-.19-1.15-1.53-1.15-2.92s.73-2.07.99-2.35c.26-.28.56-.35.75-.35h.54c.17 0 .4-.06.63.48.24.56.8 1.94.87 2.08.07.14.12.3.02.49-.1.19-.14.3-.28.47-.14.16-.3.36-.42.48-.14.14-.28.29-.12.56.16.28.71 1.17 1.53 1.9 1.05.93 1.94 1.22 2.21 1.36.28.14.44.12.6-.07.17-.19.7-.81.89-1.09.19-.28.37-.23.63-.14.26.1 1.64.77 1.92.91.28.14.47.21.54.33.07.12.07.68-.17 1.36z"/></svg></a>

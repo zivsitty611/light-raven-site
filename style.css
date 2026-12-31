@@ -679,6 +679,13 @@ a:hover{color:#F6D7A2}
   text-decoration:none;
   font-size:18px;
 }
+.footer-logo{
+  width:88px;
+  height:88px;
+  object-fit:contain;
+  display:block;
+  margin:4px auto 10px;
+}
 .footer-invite{
   margin:0;
   font-family:'Bellefair','Frank Ruhl Libre',serif;
@@ -1067,21 +1074,52 @@ body.lightbox-open{
   display:block;
 }
 .home-intro-copy{
-  width:min(680px,100%);
+  width:min(34em,100%);
   display:flex;
   flex-direction:column;
-  gap:26px;
-  text-align:right;
+  align-items:center;
+  gap:28px;
+  text-align:center;
+  padding-inline:8px;
+  font-size:20px;
 }
 .home-intro-copy p{
   margin:0;
-  font-size:20px;
+  font-size:1em;
   line-height:1.85;
   color:#F4EEE4;
+  text-align:center;
+}
+.home-intro-copy .home-intro-lead{
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:1.35em;
+  line-height:1.55;
+  color:#E8B86A;
+}
+.home-intro-ornament{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  width:min(220px,70%);
+  color:rgba(232,184,106,.55);
+  font-size:13px;
+  line-height:1;
+}
+.home-intro-ornament::before,
+.home-intro-ornament::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(240,201,138,.7),transparent);
 }
 .home-intro-copy .home-intro-invite{
-  color:#F6D7A2;
-  font-size:20px;
+  margin-top:4px;
+  color:rgba(246,215,162,.78);
+  font-size:19px;
+  font-style:italic;
+  text-align:center;
 }
 .home-worlds{
   max-width:1200px;
@@ -1091,8 +1129,10 @@ body.lightbox-open{
 .home-worlds .section-title{
   text-align:center;
   margin-bottom:36px;
-  font-size:clamp(3.9rem,5.4vw,4.3rem);
-  line-height:1.15;
+  font-size:5rem;
+  line-height:1.12;
+  white-space:nowrap;
+  letter-spacing:0;
 }
 .world-grid{
   display:grid;
@@ -1133,7 +1173,7 @@ body.lightbox-open{
 }
 .world img.workshops-card{
   object-fit:cover;
-  object-position:center center;
+  object-position:center top;
 }
 .world img.rebirthing-card{
   object-fit:cover;
@@ -1504,7 +1544,10 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .hero-portrait{max-width:240px}
   .page-shell .section-title,
   .page-shell .path-heading{font-size:32px !important}
-  .page-shell .home-worlds .section-title{font-size:3.25rem !important}
+  .page-shell .home-worlds .section-title{
+    font-size:clamp(3.4rem, 13vw, 4.2rem) !important;
+    letter-spacing:-0.02em;
+  }
   .page-shell article.step-card,
   .page-shell article.practical-card,
   .page-shell article.event-card,
@@ -1547,9 +1590,11 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
     font-size:clamp(26px, calc((100cqi - 64px) / 8.65), 32px);
   }
   .world p{font-size:19px}
-  .home-intro-copy{gap:22px}
-  .home-intro-copy p,
-  .home-intro-copy .home-intro-invite{font-size:19px}
+  .home-intro{padding-left:22px !important;padding-right:22px !important}
+  .home-intro-copy{gap:26px;padding-inline:4px;font-size:19px}
+  .home-intro-copy p{font-size:1em}
+  .home-intro-copy .home-intro-lead{font-size:1.35em}
+  .home-intro-copy .home-intro-invite{font-size:18px}
   .lightbox{padding:68px 54px 24px}
   .lightbox-nav{width:46px;height:46px;margin-top:-23px}
   .lightbox-prev{inset-inline-start:8px}
@@ -1565,11 +1610,15 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .home-hero-copy{padding:0 16px 40px}
   .home-worlds{padding-bottom:72px}
   .world img{height:210px}
+  .footer-logo{width:72px;height:72px;margin:2px auto 8px}
   .glass-card{padding:22px 18px !important}
 }
 
 @media (max-width:600px){
-  .page-shell .home-worlds .section-title{font-size:3.25rem !important}
+  .page-shell .home-worlds .section-title{
+    font-size:clamp(3.4rem, 13vw, 4.2rem) !important;
+    letter-spacing:-0.02em;
+  }
 }
 
 @media (prefers-reduced-motion:reduce){
