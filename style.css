@@ -1523,17 +1523,21 @@ body.lightbox-open{
   margin-top:4px;
 }
 .path-about-link{
+  flex:1 0 100%;
   width:100%;
-  margin-top:2px;
-  color:#E8C48A;
-  font-size:1.15rem;
-  line-height:1.4;
-  text-align:center;
-  text-decoration:underline;
-  text-underline-offset:4px;
-  text-decoration-thickness:1px;
+  margin-top:0;
+  background:rgba(232,184,106,.08);
+  color:#F0C98A;
+  border:1px solid rgba(232,184,106,.55);
+  box-shadow:none;
+  text-decoration:none;
+  font-size:18px;
 }
-.path-about-link:hover{color:#F6D7A2}
+.path-about-link:hover{
+  background:rgba(232,184,106,.16);
+  color:#F6D7A2;
+  border-color:rgba(240,201,138,.8);
+}
 .path-about-link:focus-visible{
   outline:2px solid #E8B86A;
   outline-offset:3px;
