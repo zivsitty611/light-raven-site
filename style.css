@@ -1133,7 +1133,7 @@ body.lightbox-open{
 }
 .world img.workshops-card{
   object-fit:cover;
-  object-position:center 25%;
+  object-position:center center;
 }
 .world img.rebirthing-card{
   object-fit:cover;
