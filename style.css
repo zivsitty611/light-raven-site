@@ -405,9 +405,11 @@ a:hover{color:#F6D7A2}
 }
 .hero-image.product-shot{
   object-fit:contain;
-  background:#f7f3ec;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(212,175,95,.28), rgba(212,175,95,.08) 45%, rgba(0,0,0,0) 70%),
+    #16100c;
   height:300px;
-  padding:12px;
+  padding:16px;
 }
 .hero-image.pos-portrait{
   height:420px;
@@ -479,6 +481,7 @@ a:hover{color:#F6D7A2}
   box-shadow:0 0 12px rgba(232,168,74,.55);
 }
 .path-buy .path-heading,
+.path-create .path-heading,
 #shipping-heading{
   margin-bottom:14px;
 }
@@ -599,8 +602,10 @@ a:hover{color:#F6D7A2}
 .hero-image.pos-workshop{object-position:center 62%}
 .card-media.contain{
   object-fit:contain;
-  background:#f7f3ec;
-  padding:10px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(212,175,95,.28), rgba(212,175,95,.08) 45%, rgba(0,0,0,0) 70%),
+    #16100c;
+  padding:14px;
 }
 .card-media.custom-lotus-card{
   object-fit:cover;
@@ -706,6 +711,14 @@ a:hover{color:#F6D7A2}
   transition:transform .25s,border-color .25s;
 }
 .preview-strip img{aspect-ratio:4/3}
+.gallery-grid img.cutout,
+.preview-strip img.cutout{
+  object-fit:contain;
+  padding:12px;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(212,175,95,.28), rgba(212,175,95,.08) 45%, rgba(0,0,0,0) 70%),
+    #16100c;
+}
 .mosaic img{aspect-ratio:4/5}
 .mosaic.feather img{aspect-ratio:3/5}
 .gallery-grid img:hover,
@@ -1623,13 +1636,6 @@ body.lightbox-open{
   letter-spacing:0;
   line-height:1;
 }
-.path-sub{
-  margin:-4px 0 18px;
-  max-width:68ch;
-  font-size:19px;
-  line-height:1.8;
-  color:#F4EEE4;
-}
 .mark{color:#F0C98A;font-weight:600}
 .path-or{
   display:flex;
@@ -1682,7 +1688,6 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
 @media (max-width:640px){
   .path-fork{padding-left:16px;padding-right:16px}
   .path-panel{padding:22px 16px 20px !important}
-  .path-sub{font-size:18px}
   .path-or{font-size:20px;margin:12px 0}
   .path-jump{flex-direction:column}
   .path-jump .btn{width:100%}
