@@ -639,7 +639,10 @@ a:hover{color:#F6D7A2}
 .card-media.pos-pyramid,
 .gallery-grid img.pos-pyramid{object-position:center 58%}
 .card-media.pos-workshop,
-.hero-image.pos-workshop{object-position:center 62%}
+.hero-image.pos-workshop{
+  object-fit:cover;
+  object-position:center 50%;
+}
 .card-media.contain{
   object-fit:contain;
   background:
