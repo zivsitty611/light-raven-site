@@ -49,7 +49,7 @@ a:hover{color:#F6D7A2}
   header nav{justify-content:center;gap:10px 0 !important;font-size:17px !important}
   section{padding-left:16px !important;padding-right:16px !important}
   article{padding:28px 20px !important}
-  h2{font-size:28px !important}
+  h2{font-size:30px !important}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -163,18 +163,18 @@ a:hover{color:#F6D7A2}
 }
 .display{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:clamp(40px,6vw,68px);
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:clamp(43px,6.5vw,74px);
   line-height:1.12;
   color:#F7F1E6;
   text-wrap:balance;
 }
 .section-title{
   margin:0 0 20px;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:clamp(1.75rem,4vw,2.5rem);
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:clamp(1.9rem,4.3vw,2.7rem);
   line-height:1.25;
   color:#F7F1E6;
 }
@@ -304,8 +304,8 @@ a:hover{color:#F6D7A2}
   flex-direction:column;
   gap:14px;
 }
-.hero-copy .display{font-size:clamp(44px,6vw,72px)}
-.hero-copy .display-long{font-size:clamp(34px,4.8vw,56px)}
+.hero-copy .display{font-size:clamp(48px,6.5vw,78px)}
+.hero-copy .display-long{font-size:clamp(37px,5.2vw,60px)}
 .hero-image,
 .hero-portrait,
 .hero-loop,
@@ -373,9 +373,9 @@ a:hover{color:#F6D7A2}
 .path-section + .path-section{padding-top:12px}
 .path-heading{
   margin:0 0 16px;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:clamp(1.75rem,4vw,2.25rem);
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:clamp(1.9rem,4.3vw,2.45rem);
   color:#E8B86A;
   text-shadow:0 0 22px rgba(232,168,74,.18);
 }
@@ -470,9 +470,9 @@ a:hover{color:#F6D7A2}
 .glass-card h2,
 .glass-card h3{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:28px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:30px;
   line-height:1.25;
   color:#F7F1E6;
 }
@@ -492,9 +492,9 @@ a:hover{color:#F6D7A2}
 .info-card h3,
 .practical-card h3{
   margin:0 0 8px;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:24px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:26px;
   color:#E8B86A;
   text-shadow:0 0 18px rgba(232,168,74,.16);
 }
@@ -623,9 +623,9 @@ a:hover{color:#F6D7A2}
 }
 .step-card h3{
   margin:0 0 8px;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:24px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:26px;
   color:#F7F1E6;
 }
 .about-ziv{
@@ -681,9 +681,9 @@ a:hover{color:#F6D7A2}
 }
 .footer-invite{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:clamp(26px,4vw,34px);
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:clamp(28px,4.3vw,37px);
   color:#F7F1E6;
 }
 .footer-contact,
@@ -804,8 +804,9 @@ body.lightbox-open{
 .nowrap{white-space:nowrap}
 .hero-kicker{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
-  font-size:24px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:26px;
   color:#E8B86A;
   line-height:1.4;
 }
@@ -877,9 +878,9 @@ body.lightbox-open{
 .event-card h3,
 .fit-item h3{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:24px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:26px;
   color:#F7F1E6;
 }
 .gift-box{
@@ -903,8 +904,9 @@ body.lightbox-open{
 .faq summary{
   cursor:pointer;
   padding:18px 20px;
-  font-family:'Frank Ruhl Libre',serif;
-  font-size:22px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:24px;
   line-height:1.4;
   color:#F7F1E6;
   list-style:none;
@@ -999,7 +1001,7 @@ body.lightbox-open{
     0 0 0 1px rgba(217,163,91,.16),
     0 14px 34px rgba(217,163,91,.12);
 }
-.practical-card h3{font-size:26px;line-height:1.3}
+.practical-card h3{font-size:28px;line-height:1.3}
 .practical-card p{
   margin:0;
   color:#F4EEE4;
@@ -1037,9 +1039,9 @@ body.lightbox-open{
 }
 .home-hero h1{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:clamp(52px,9vw,112px);
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:clamp(56px,9.7vw,120px);
   line-height:1.05;
   color:#F7F1E6;
   text-shadow:0 12px 40px rgba(0,0,0,.5);
@@ -1089,7 +1091,7 @@ body.lightbox-open{
 .home-worlds .section-title{
   text-align:center;
   margin-bottom:36px;
-  font-size:clamp(3.6rem,5vw,4rem);
+  font-size:clamp(3.9rem,5.4vw,4.3rem);
   line-height:1.15;
 }
 .world-grid{
@@ -1135,17 +1137,28 @@ body.lightbox-open{
 }
 .world h3{
   margin:0 28px;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:34px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:37px;
   line-height:1.25;
   color:#F7F1E6;
+}
+.world h3::after{
+  content:"";
+  display:block;
+  width:60px;
+  height:1px;
+  margin-top:8px;
+  background:linear-gradient(to left,#F0C98A,rgba(240,201,138,0));
 }
 .world p{
   margin:0 28px;
   font-size:20px;
   line-height:1.75;
   color:#E8DCCB;
+}
+.world h3 + p{
+  margin-top:-4px;
 }
 .world span{
   margin:auto 28px 0;
@@ -1164,18 +1177,18 @@ body.lightbox-open{
 }
 .plain-hero h1{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:clamp(44px,6vw,72px);
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:clamp(48px,6.5vw,78px);
   line-height:1.12;
   color:#F7F1E6;
   text-wrap:balance;
 }
 .accent-line{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
   font-weight:400;
-  font-size:28px;
+  font-size:30px;
   color:#E8B86A;
 }
 .plain-hero .lead{max-width:720px}
@@ -1249,17 +1262,18 @@ body.lightbox-open{
 }
 .invite-panel h2{
   margin:0 0 8px;
-  font-family:'Frank Ruhl Libre',serif;
-  font-weight:500;
-  font-size:clamp(1.6rem,3vw,2.1rem);
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:clamp(1.75rem,3.2vw,2.27rem);
   line-height:1.3;
   color:#F7F1E6;
 }
 .invite-panel p{margin:0;color:#F4EEE4}
 .price{
   margin:0;
-  font-family:'Frank Ruhl Libre',serif;
-  font-size:28px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:30px;
   color:#F0C98A;
 }
 .shop-note{max-width:760px}
@@ -1324,8 +1338,9 @@ body.lightbox-open{
   border:1px solid rgba(240,201,138,.7);
   background:rgba(232,184,106,.16);
   color:#F6D7A2;
-  font-family:'Frank Ruhl Libre',serif;
-  font-size:16px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:17px;
   letter-spacing:0;
   line-height:1;
 }
@@ -1344,8 +1359,9 @@ body.lightbox-open{
   gap:14px;
   margin:14px 0;
   color:#F0C98A;
-  font-family:'Frank Ruhl Libre',serif;
-  font-size:22px;
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+  font-size:24px;
 }
 .path-or::before,
 .path-or::after{
@@ -1356,6 +1372,10 @@ body.lightbox-open{
   box-shadow:0 0 10px rgba(232,184,106,.5);
 }
 .hero-copy{min-width:0}
+h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.accent-line,.faq summary,.price,.path-or,.path-num{
+  font-family:'Bellefair','Frank Ruhl Libre',serif;
+  font-weight:400;
+}
 .display,.section-title,.path-heading,h1,h2,h3{overflow-wrap:break-word}
 @media (max-width:900px){
   .orgonite-open{
@@ -1465,22 +1485,22 @@ body.lightbox-open{
   .hero{padding-top:22px;padding-bottom:22px;gap:20px;border-radius:22px}
   .hero::after{inset:8px}
   .eyebrow{letter-spacing:2px;font-size:15px}
-  .hero-copy .display{font-size:clamp(40px,12vw,56px)}
-  .hero-copy .display-long{font-size:clamp(32px,9vw,44px)}
+  .hero-copy .display{font-size:clamp(43px,12.5vw,60px)}
+  .hero-copy .display-long{font-size:clamp(35px,9.5vw,48px)}
   .hero-image,
   .hero-image.product-shot{height:240px}
   .hero-image.pos-portrait{height:340px}
   .hero-portrait{max-width:240px}
   .page-shell .section-title,
-  .page-shell .path-heading{font-size:30px !important}
-  .page-shell .home-worlds .section-title{font-size:3rem !important}
+  .page-shell .path-heading{font-size:32px !important}
+  .page-shell .home-worlds .section-title{font-size:3.25rem !important}
   .page-shell article.step-card,
   .page-shell article.practical-card,
   .page-shell article.event-card,
   .page-shell article.soft-card,
   .page-shell article.info-card{padding:22px 18px !important}
   .story-media-pair{grid-template-columns:1fr;gap:16px;max-width:420px}
-  .practical-card h3{font-size:24px}
+  .practical-card h3{font-size:26px}
   .practical-card p,
   .hero-note,
   .fact-item strong,
@@ -1503,7 +1523,7 @@ body.lightbox-open{
   .preview-strip,
   .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .atmosphere-photos{gap:10px}
-  .path-heading{font-size:30px !important}
+  .path-heading{font-size:32px !important}
   .card,
   .path-card,
   .product-card{padding:0 !important}
@@ -1511,7 +1531,7 @@ body.lightbox-open{
   .card-body{padding:0 18px 20px}
   .card-body h3,
   .card h3,
-  .world h3{font-size:30px}
+  .world h3{font-size:32px}
   .world p{font-size:19px}
   .home-intro-copy{gap:22px}
   .home-intro-copy p,
@@ -1527,7 +1547,7 @@ body.lightbox-open{
   .gift-box-inner,
   .soon-panel,
   .invite-panel{padding:22px 18px}
-  .faq summary{font-size:20px}
+  .faq summary{font-size:22px}
   .home-hero-copy{padding:0 16px 40px}
   .home-worlds{padding-bottom:72px}
   .world img{height:210px}
@@ -1535,7 +1555,7 @@ body.lightbox-open{
 }
 
 @media (max-width:600px){
-  .page-shell .home-worlds .section-title{font-size:3rem !important}
+  .page-shell .home-worlds .section-title{font-size:3.25rem !important}
 }
 
 @media (prefers-reduced-motion:reduce){
