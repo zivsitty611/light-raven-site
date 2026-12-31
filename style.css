@@ -874,6 +874,55 @@ a:hover{color:#F6D7A2}
   font-size:26px;
   color:#F7F1E6;
 }
+.step-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:0.9rem;
+}
+.step-row{
+  position:relative;
+  display:flex;
+  align-items:flex-start;
+  gap:0.75rem;
+}
+.step-list .step-num{
+  flex:0 0 2rem;
+  width:2rem;
+  height:2rem;
+  margin:0;
+  font-size:0.95rem;
+  box-shadow:none;
+  position:relative;
+  z-index:1;
+}
+.step-row:not(:last-child)::after{
+  content:"";
+  position:absolute;
+  inset-inline-start:calc(1rem - 0.5px);
+  top:2rem;
+  bottom:-0.9rem;
+  width:1px;
+  background:rgba(232,184,106,.78);
+}
+.step-copy{
+  min-width:0;
+  padding-top:0.05rem;
+}
+.step-list h3{
+  margin:0;
+  font-family:'Heebo',sans-serif;
+  font-weight:700;
+  font-size:1.3rem;
+  line-height:1.3;
+  color:#E8B86A;
+}
+.step-list .muted{
+  margin:0.12rem 0 0;
+  line-height:1.45;
+}
 .about-ziv{
   max-width:1200px;
   margin:0 auto;
