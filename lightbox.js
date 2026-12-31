@@ -14,7 +14,8 @@
   function isEligible(img) {
     if (!(img instanceof HTMLImageElement)) return false;
     if (!img.getAttribute("src")) return false;
-    if (img.closest(".lightbox, .site-header, header, nav, .world, .contact-icon, .brand")) return false;
+    if (img.closest(".lightbox, .site-header, header, nav, .contact-icon, .brand")) return false;
+    if (img.closest(".world") && !img.classList.contains("wall-paintings-card")) return false;
     return true;
   }
 
