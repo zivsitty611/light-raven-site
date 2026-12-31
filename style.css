@@ -1125,6 +1125,10 @@ body.lightbox-open{
   object-position:center;
   display:block;
 }
+.world img.wall-paintings-card{
+  object-fit:cover;
+  object-position:center 35%;
+}
 .world h3{
   margin:0 28px;
   font-family:'Frank Ruhl Libre',serif;
