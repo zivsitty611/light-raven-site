@@ -1131,7 +1131,7 @@ body.lightbox-open{
 }
 .world img.rebirthing-card{
   object-fit:cover;
-  object-position:center 30%;
+  object-position:center top;
 }
 .world h3{
   margin:0 28px;
