@@ -166,8 +166,26 @@ a:hover{color:#F6D7A2}
   color:#E8B86A;
   text-decoration:none;
   font-size:18px;
+  white-space:nowrap;
+}
+.page-back-home .back-arrow{
+  display:inline-block;
+  margin-inline-end:6px;
+  font-size:14px;
+  line-height:1;
+  color:#E8B86A;
 }
 .page-back-home a:hover{color:#F6D7A2}
+.page-back-home a:hover .back-arrow{color:#F6D7A2}
+@media (max-width:640px){
+  .page-back-home{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+  }
+  .page-back-home .back-sep{display:none}
+}
 .world-intro{
   max-width:900px;
   margin:0 auto;
