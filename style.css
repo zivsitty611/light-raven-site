@@ -1131,6 +1131,10 @@ body.lightbox-open{
   object-fit:cover;
   object-position:center 35%;
 }
+.world img.workshops-card{
+  object-fit:cover;
+  object-position:center 25%;
+}
 .world img.rebirthing-card{
   object-fit:cover;
   object-position:center top;
@@ -1142,6 +1146,13 @@ body.lightbox-open{
   font-size:37px;
   line-height:1.25;
   color:#F7F1E6;
+}
+.world{
+  container-type:inline-size;
+}
+.world h3.workshops-card-title{
+  white-space:nowrap;
+  font-size:clamp(26px, calc((100cqi - 64px) / 8.65), 36px);
 }
 .world h3::after{
   content:"";
@@ -1532,6 +1543,9 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .card-body h3,
   .card h3,
   .world h3{font-size:32px}
+  .world h3.workshops-card-title{
+    font-size:clamp(26px, calc((100cqi - 64px) / 8.65), 32px);
+  }
   .world p{font-size:19px}
   .home-intro-copy{gap:22px}
   .home-intro-copy p,
