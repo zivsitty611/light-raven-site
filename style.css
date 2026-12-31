@@ -549,7 +549,6 @@ a:hover{color:#F6D7A2}
 .info-card,
 .badge-item,
 .fit-item,
-.event-card,
 .practical-card,
 .next-workshop-card,
 .facts-bar-card,
@@ -1025,7 +1024,6 @@ body.lightbox-open{
 }
 .badge-grid,
 .fit-grid,
-.event-grid,
 .model-grid,
 .step-grid.six{
   display:grid;
@@ -1033,19 +1031,16 @@ body.lightbox-open{
 }
 .badge-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .fit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.event-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .model-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .step-grid.six{grid-template-columns:repeat(3,minmax(0,1fr))}
 .badge-item,
-.fit-item,
-.event-card{
+.fit-item{
   padding:18px 18px;
   border-radius:16px;
   color:#F4EEE4;
   font-size:17.5px;
   line-height:1.75;
 }
-.event-card h3,
 .fit-item h3{
   margin:0;
   font-family:'Bellefair','Frank Ruhl Libre',serif;
@@ -1698,7 +1693,6 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .step-grid.six,
   .badge-grid,
   .model-grid,
-  .event-grid,
   .facts-bar-card,
   .preview-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
   .material-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -1776,7 +1770,6 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   }
   .page-shell article.step-card,
   .page-shell article.practical-card,
-  .page-shell article.event-card,
   .page-shell article.soft-card,
   .page-shell article.info-card{padding:22px 18px !important}
   .page-shell .material-grid article.soft-card{padding:4px 8px 2px !important}
@@ -1797,7 +1790,6 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .step-grid.six,
   .badge-grid,
   .fit-grid,
-  .event-grid,
   .model-grid,
   .facts-bar-card,
   .gallery-grid,
