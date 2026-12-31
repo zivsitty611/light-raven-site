@@ -465,7 +465,48 @@ a:hover{color:#F6D7A2}
 }
 .path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.material-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.material-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:0;
+  margin:22px 0;
+  align-items:stretch;
+}
+.material-grid .soft-card{
+  border:none;
+  background:none;
+  box-shadow:none;
+  backdrop-filter:none;
+  -webkit-backdrop-filter:none;
+  border-radius:0;
+  padding:6px 12px 4px;
+  text-align:center;
+}
+.material-grid .soft-card + .soft-card{
+  border-inline-start:1px solid rgba(232,184,106,.5);
+}
+.material-icon{
+  width:40px;
+  height:40px;
+  display:block;
+  margin:0 auto 8px;
+  fill:none;
+  stroke:#E8B86A;
+  stroke-width:1.5;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.material-grid .soft-card h3{
+  margin:0 0 6px;
+  font-size:22px;
+  line-height:1.2;
+  text-shadow:none;
+}
+.material-grid .soft-card p{
+  margin:0;
+  font-size:16px;
+  line-height:1.45;
+  color:#E8DCCB;
+}
 .info-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 .step-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1567,7 +1608,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .event-grid,
   .facts-bar-card,
   .preview-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .material-grid,
+  .material-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .info-grid,
   .next-workshop-card{grid-template-columns:1fr}
   .hero-image,
@@ -1644,6 +1685,9 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .page-shell article.event-card,
   .page-shell article.soft-card,
   .page-shell article.info-card{padding:22px 18px !important}
+  .page-shell .material-grid article.soft-card{padding:4px 8px 2px !important}
+  .material-grid .soft-card h3{font-size:22px}
+  .material-grid .soft-card p{font-size:15.5px}
   .story-media-pair{grid-template-columns:1fr;gap:16px;max-width:420px}
   .practical-card h3{font-size:26px}
   .practical-card p,
