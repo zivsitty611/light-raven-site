@@ -923,32 +923,19 @@ a:hover{color:#F6D7A2}
   margin:0.12rem 0 0;
   line-height:1.45;
 }
-.about-ziv{
-  max-width:1200px;
-  margin:0 auto;
-  padding:12px 24px 36px;
-  display:flex;
-  flex-wrap:wrap;
-  gap:28px;
-  align-items:center;
+.about-ziv-intro{
+  text-align:center;
 }
-.about-ziv img{
-  flex:1 1 280px;
-  width:100%;
-  max-width:420px;
-  height:420px;
-  object-fit:cover;
-  object-position:center 72%;
-  border-radius:18px;
-  border:1px solid rgba(232,184,106,.4);
-  box-shadow:0 18px 46px rgba(0,0,0,.35);
-  display:block;
+.about-ziv-intro .orgonite-what-is-photo{
+  margin:0 auto 22px;
+  object-position:center 42%;
 }
-.about-ziv-copy{
-  flex:1 1 360px;
-  display:flex;
-  flex-direction:column;
-  gap:14px;
+.about-ziv-intro .section-title{
+  text-align:center;
+}
+.about-ziv-intro .lead{
+  max-width:38em;
+  margin-inline:auto;
 }
 .closing-cta{
   max-width:900px;
@@ -1884,7 +1871,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .atmosphere-section,
   .story-block,
   .practical-section,
-  .about-ziv,
+  .about-ziv-intro,
   .closing-cta,
   .next-workshop,
   .facts-bar,
@@ -1980,7 +1967,6 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .btn{width:100%;align-self:stretch;font-size:18px}
   .cta-row,
   .btn-row{width:100%}
-  .about-ziv img{height:320px;max-width:none}
   .gift-box-inner,
   .soon-panel,
   .invite-panel{padding:22px 18px}
