@@ -1089,8 +1089,8 @@ body.lightbox-open{
 .home-worlds .section-title{
   text-align:center;
   margin-bottom:36px;
-  font-size:clamp(2.4rem,5vw,3.45rem);
-  line-height:1.2;
+  font-size:clamp(3.6rem,5vw,4rem);
+  line-height:1.15;
 }
 .world-grid{
   display:grid;
@@ -1465,7 +1465,7 @@ body.lightbox-open{
   .hero-portrait{max-width:240px}
   .page-shell .section-title,
   .page-shell .path-heading{font-size:30px !important}
-  .page-shell .home-worlds .section-title{font-size:36px !important}
+  .page-shell .home-worlds .section-title{font-size:3rem !important}
   .page-shell article.step-card,
   .page-shell article.practical-card,
   .page-shell article.event-card,
@@ -1524,6 +1524,10 @@ body.lightbox-open{
   .home-worlds{padding-bottom:72px}
   .world img{height:210px}
   .glass-card{padding:22px 18px !important}
+}
+
+@media (max-width:600px){
+  .page-shell .home-worlds .section-title{font-size:3rem !important}
 }
 
 @media (prefers-reduced-motion:reduce){
