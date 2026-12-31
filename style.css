@@ -1069,11 +1069,6 @@ body.lightbox-open{
   line-height:1.85;
   color:#F4EEE4;
 }
-.home-intro-copy .home-intro-open{
-  font-size:22px;
-  line-height:1.85;
-  color:#E8B86A;
-}
 .home-intro-copy .home-intro-invite{
   color:#F6D7A2;
   font-size:20px;
@@ -1504,7 +1499,6 @@ body.lightbox-open{
   .home-intro-copy{gap:22px}
   .home-intro-copy p,
   .home-intro-copy .home-intro-invite{font-size:19px}
-  .home-intro-copy .home-intro-open{font-size:21px}
   .lightbox{padding:68px 54px 24px}
   .lightbox-nav{width:46px;height:46px;margin-top:-23px}
   .lightbox-prev{inset-inline-start:8px}
