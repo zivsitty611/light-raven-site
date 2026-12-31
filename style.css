@@ -478,7 +478,8 @@ a:hover{color:#F6D7A2}
   background:linear-gradient(to left,#F0C98A,rgba(240,201,138,0));
   box-shadow:0 0 12px rgba(232,168,74,.55);
 }
-.path-buy .path-heading{
+.path-buy .path-heading,
+#shipping-heading{
   margin-bottom:14px;
 }
 .path-grid,
