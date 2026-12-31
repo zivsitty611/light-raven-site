@@ -574,6 +574,12 @@ a:hover{color:#F6D7A2}
   background:#f7f3ec;
   padding:10px;
 }
+.card-media.custom-lotus-card{
+  object-fit:cover;
+  object-position:center 45%;
+  background:transparent;
+  padding:0;
+}
 .card-body{
   display:flex;
   flex-direction:column;
