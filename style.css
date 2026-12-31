@@ -89,13 +89,21 @@ a:hover{color:#F6D7A2}
   }
 }
 .brand{
-  font-family:'Frank Ruhl Libre',serif;
-  font-size:30px;
-  color:#F7F1E6;
+  display:inline-flex;
+  align-items:center;
   text-decoration:none;
-  letter-spacing:.4px;
+  line-height:0;
 }
-.brand:hover{color:#FFF8EE}
+.brand img{
+  height:52px;
+  width:auto;
+  display:block;
+  transition:filter .2s, transform .2s;
+}
+.brand:hover img,
+.brand:focus-visible img{
+  filter:drop-shadow(0 0 10px rgba(232,184,106,.62));
+}
 .site-nav,
 .sub-nav{
   display:flex;
@@ -1412,8 +1420,9 @@ body.lightbox-open{
   .site-header{
     justify-content:center !important;
     text-align:center;
-    padding:20px 16px !important;
+    padding:16px 16px 14px !important;
   }
+  .brand img{height:44px}
   .header-back{text-align:center}
   .page-shell{font-size:18px}
   .lead{font-size:18px}
