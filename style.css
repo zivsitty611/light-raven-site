@@ -1478,15 +1478,29 @@ body.lightbox-open{
 }
 .orgonite-hero .hero-copy,
 .orgonite-intro-copy{
-  max-width:min(34em,100%);
+  width:100%;
+  max-width:min(100%,40em);
   margin-inline:auto;
   align-items:center;
   text-align:center;
 }
 .orgonite-intro-copy .home-kicker,
-.orgonite-intro-copy .display{
+.orgonite-intro-copy .display,
+.orgonite-intro-copy .home-intro-lead{
   width:100%;
+  max-width:100%;
+  margin-inline:auto;
   text-align:center;
+}
+.orgonite-intro-copy .home-intro-ornament{
+  margin-inline:auto;
+  text-align:center;
+}
+.orgonite-intro-copy .home-intro-lead{
+  text-wrap:balance;
+}
+.orgonite-intro-copy .home-intro-lead ~ .home-intro-lead{
+  color:#F4EEE4;
 }
 .orgonite-intro-copy .path-jump{
   justify-content:center;
