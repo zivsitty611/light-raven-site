@@ -1074,6 +1074,63 @@ a:hover{color:#F6D7A2}
   font-weight:500;
   color:#E8B86A;
 }
+.custom-page .custom-accordions{
+  max-width:900px;
+  margin:18px auto 10px;
+  padding:0 24px;
+}
+.custom-page .custom-accordions .faq summary{
+  font-size:26px;
+  padding:20px 22px;
+}
+.custom-page .custom-accordions .faq-body{
+  padding:0 22px 22px;
+}
+.custom-page .custom-accordions .faq details p,
+.custom-page .custom-accordions .faq-body .lead{
+  padding:0;
+  font-size:1.18rem;
+  line-height:1.7;
+  color:#F7F1E6;
+}
+.custom-page .custom-accordions .faq-body .lead + .lead,
+.custom-page .custom-accordions .faq-body .lead + .material-grid,
+.custom-page .custom-accordions .material-grid + .lead{
+  margin-top:16px;
+}
+.custom-page .custom-accordions .material-grid{
+  margin:18px 0;
+}
+.custom-page .custom-accordions .material-grid .soft-card p{
+  padding:0;
+  font-size:16px;
+  line-height:1.45;
+  color:#E8DCCB;
+}
+.custom-page .custom-accordions .benefit-grid{
+  gap:12px;
+}
+.custom-page .custom-accordions .benefit-item{
+  font-size:1.12rem;
+  line-height:1.55;
+}
+.custom-page .custom-accordions .custom-about-ziv{
+  text-align:center;
+}
+.custom-page .custom-accordions .custom-about-ziv .orgonite-what-is-photo{
+  width:min(280px,100%);
+  margin:4px auto 18px;
+  object-position:center 42%;
+}
+.custom-page .custom-accordions details::details-content{
+  transition:height .35s ease, content-visibility .35s allow-discrete;
+}
+@media (min-width:768px){
+  .custom-page .custom-accordions .material-grid .soft-card p{
+    font-size:18px;
+    color:#F7F1E6;
+  }
+}
 .closing-cta{
   max-width:900px;
   margin:0 auto;
@@ -2031,6 +2088,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .next-workshop,
   .facts-bar,
   .gift-box,
+  .custom-accordions,
   .wrap,
   .home-intro,
   .home-worlds,
@@ -2139,6 +2197,9 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .invite-panel{padding:22px 18px}
   .custom-page .custom-gift .lead{font-size:1.18rem}
   .faq summary{font-size:22px}
+  .custom-page .custom-accordions .faq summary{font-size:24px;padding:18px 16px}
+  .custom-page .custom-accordions .faq-body{padding:0 16px 18px}
+  .custom-page .custom-accordions .material-grid .soft-card p{font-size:15.5px}
   .home-hero-copy{padding:0 16px 40px}
   .home-worlds{padding-bottom:72px}
   .world img{height:210px}
