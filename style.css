@@ -57,6 +57,32 @@ a:hover{color:#F6D7A2}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .world:hover,.card:hover,.glass-card:hover{transform:none}
+  .home-hero-copy .home-kicker,
+  .home-intro-copy .home-kicker,
+  .plain-hero .eyebrow,
+  .split[aria-labelledby="process-title"] .eyebrow,
+  .home-hero-copy h1,
+  .home-intro-copy h1,
+  .plain-hero h1,
+  .split[aria-labelledby="process-title"] h1,
+  .home-intro-copy .hero-kicker,
+  .plain-hero .accent-line,
+  .home-hero-copy .home-intro-ornament,
+  .home-intro-copy .home-intro-ornament,
+  .home-intro-copy .home-intro-lead,
+  .home-intro .home-intro-copy p,
+  .plain-hero .lead,
+  .split[aria-labelledby="process-title"] .lead,
+  .home-intro-copy .path-jump,
+  .home-intro-copy .cta-row,
+  .home-intro-copy .hero-note,
+  .home-intro-copy .next-workshop-card{
+    animation-name:intro-rise !important;
+    animation-duration:.9s !important;
+    animation-timing-function:ease-out !important;
+    animation-fill-mode:both !important;
+    animation-iteration-count:1 !important;
+  }
 }
 
 .page-shell{
@@ -2137,51 +2163,49 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
     transform:translateY(0);
   }
 }
-@media (prefers-reduced-motion:no-preference){
-  .home-hero-copy .home-kicker,
-  .home-intro-copy .home-kicker,
-  .plain-hero .eyebrow,
-  .split[aria-labelledby="process-title"] .eyebrow{
-    animation:intro-rise .9s ease-out 0s both;
-  }
-  .home-hero-copy h1,
-  .home-intro-copy h1,
-  .plain-hero h1,
-  .split[aria-labelledby="process-title"] h1{
-    animation:intro-rise .9s ease-out .12s both;
-  }
-  .home-intro-copy .hero-kicker,
-  .plain-hero .accent-line{
-    animation:intro-rise .9s ease-out .18s both;
-  }
-  .home-hero-copy .home-intro-ornament,
-  .home-intro-copy .home-intro-ornament{
-    animation:intro-rise .9s ease-out .25s both;
-  }
-  .home-intro-copy .home-intro-lead,
-  .home-intro .home-intro-copy p,
-  .plain-hero .lead,
-  .split[aria-labelledby="process-title"] .lead{
-    animation:intro-rise .9s ease-out .35s both;
-  }
-  .orgonite-intro-copy .home-intro-lead:nth-of-type(3),
-  .home-intro .home-intro-copy p:nth-of-type(2){
-    animation-delay:.42s;
-  }
-  .orgonite-intro-copy .home-intro-lead:nth-of-type(4),
-  .home-intro .home-intro-copy p:nth-of-type(3){
-    animation-delay:.46s;
-  }
-  .home-intro .home-intro-copy p:nth-of-type(4),
-  .home-intro .home-intro-copy .home-intro-invite{
-    animation-delay:.5s;
-  }
-  .home-intro-copy .path-jump,
-  .home-intro-copy .cta-row,
-  .home-intro-copy .hero-note,
-  .home-intro-copy .next-workshop-card{
-    animation:intro-rise .9s ease-out .5s both;
-  }
+.home-hero-copy .home-kicker,
+.home-intro-copy .home-kicker,
+.plain-hero .eyebrow,
+.split[aria-labelledby="process-title"] .eyebrow{
+  animation:intro-rise .9s ease-out 0s both;
+}
+.home-hero-copy h1,
+.home-intro-copy h1,
+.plain-hero h1,
+.split[aria-labelledby="process-title"] h1{
+  animation:intro-rise .9s ease-out .12s both;
+}
+.home-intro-copy .hero-kicker,
+.plain-hero .accent-line{
+  animation:intro-rise .9s ease-out .18s both;
+}
+.home-hero-copy .home-intro-ornament,
+.home-intro-copy .home-intro-ornament{
+  animation:intro-rise .9s ease-out .25s both;
+}
+.home-intro-copy .home-intro-lead,
+.home-intro .home-intro-copy p,
+.plain-hero .lead,
+.split[aria-labelledby="process-title"] .lead{
+  animation:intro-rise .9s ease-out .35s both;
+}
+.orgonite-intro-copy .home-intro-lead:nth-of-type(3),
+.home-intro .home-intro-copy p:nth-of-type(2){
+  animation-delay:.42s;
+}
+.orgonite-intro-copy .home-intro-lead:nth-of-type(4),
+.home-intro .home-intro-copy p:nth-of-type(3){
+  animation-delay:.46s;
+}
+.home-intro .home-intro-copy p:nth-of-type(4),
+.home-intro .home-intro-copy .home-intro-invite{
+  animation-delay:.5s;
+}
+.home-intro-copy .path-jump,
+.home-intro-copy .cta-row,
+.home-intro-copy .hero-note,
+.home-intro-copy .next-workshop-card{
+  animation:intro-rise .9s ease-out .5s both;
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -2201,4 +2225,30 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .gallery-grid img:hover,
   .preview-strip img:hover{transform:none}
   body::before{transform:none}
+  .home-hero-copy .home-kicker,
+  .home-intro-copy .home-kicker,
+  .plain-hero .eyebrow,
+  .split[aria-labelledby="process-title"] .eyebrow,
+  .home-hero-copy h1,
+  .home-intro-copy h1,
+  .plain-hero h1,
+  .split[aria-labelledby="process-title"] h1,
+  .home-intro-copy .hero-kicker,
+  .plain-hero .accent-line,
+  .home-hero-copy .home-intro-ornament,
+  .home-intro-copy .home-intro-ornament,
+  .home-intro-copy .home-intro-lead,
+  .home-intro .home-intro-copy p,
+  .plain-hero .lead,
+  .split[aria-labelledby="process-title"] .lead,
+  .home-intro-copy .path-jump,
+  .home-intro-copy .cta-row,
+  .home-intro-copy .hero-note,
+  .home-intro-copy .next-workshop-card{
+    animation-name:intro-rise !important;
+    animation-duration:.9s !important;
+    animation-timing-function:ease-out !important;
+    animation-fill-mode:both !important;
+    animation-iteration-count:1 !important;
+  }
 }
