@@ -1014,6 +1014,33 @@ a:hover{color:#F6D7A2}
     margin-inline:auto;
   }
 }
+.custom-page .custom-gift{
+  margin:18px auto 8px;
+}
+.custom-page .custom-gift .gift-box-inner{
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  gap:16px;
+  padding:32px 28px;
+  border-color:rgba(232,184,106,.72);
+}
+.custom-page .custom-gift .section-title{
+  margin:0;
+  color:#E8B86A;
+}
+.custom-page .custom-gift .section-title::before{
+  margin-inline:auto;
+  background:linear-gradient(90deg,transparent,#F0C98A,transparent);
+}
+.custom-page .custom-gift .lead{
+  margin:0;
+  max-width:720px;
+  font-size:1.22rem;
+  line-height:1.6;
+  color:#F7F1E6;
+}
 .closing-cta{
   max-width:900px;
   margin:0 auto;
@@ -2077,6 +2104,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .gift-box-inner,
   .soon-panel,
   .invite-panel{padding:22px 18px}
+  .custom-page .custom-gift .lead{font-size:1.18rem}
   .faq summary{font-size:22px}
   .home-hero-copy{padding:0 16px 40px}
   .home-worlds{padding-bottom:72px}
