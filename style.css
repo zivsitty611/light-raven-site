@@ -1006,6 +1006,14 @@ a:hover{color:#F6D7A2}
     margin-inline:auto;
   }
 }
+@media (min-width:768px){
+  .custom-page .custom-closing-photo img{
+    width:min(380px,100%);
+    max-width:380px;
+    height:auto;
+    margin-inline:auto;
+  }
+}
 .closing-cta{
   max-width:900px;
   margin:0 auto;
