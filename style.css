@@ -1041,6 +1041,13 @@ a:hover{color:#F6D7A2}
   line-height:1.6;
   color:#F7F1E6;
 }
+.custom-page .product-card .shape-price{
+  margin:-4px 0 0;
+  font-size:0.95rem;
+  line-height:1.35;
+  font-weight:500;
+  color:#E8B86A;
+}
 .closing-cta{
   max-width:900px;
   margin:0 auto;
