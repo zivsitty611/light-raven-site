@@ -1074,6 +1074,25 @@ a:hover{color:#F6D7A2}
   font-weight:500;
   color:#E8B86A;
 }
+.custom-page .product-card .shape-order{
+  align-self:flex-start;
+  width:auto;
+  min-height:0;
+  padding:6px 12px;
+  font-size:14.5px;
+  line-height:1.25;
+}
+.form-embed{
+  max-width:760px;
+  margin:0 auto;
+  padding:4px 24px 28px;
+}
+.form-embed iframe{
+  display:block;
+  width:100%;
+  border:0;
+  background:transparent;
+}
 .custom-page .custom-accordions{
   max-width:900px;
   margin:18px auto 10px;
@@ -2089,6 +2108,7 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .facts-bar,
   .gift-box,
   .custom-accordions,
+  .form-embed,
   .wrap,
   .home-intro,
   .home-worlds,
@@ -2181,6 +2201,13 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .lightbox-prev{inset-inline-start:8px}
   .lightbox-next{inset-inline-end:8px}
   .btn{width:100%;align-self:stretch;font-size:18px}
+  .custom-page .product-card .shape-order{
+    width:auto;
+    align-self:flex-start;
+    min-height:0;
+    padding:6px 12px;
+    font-size:14.5px;
+  }
   .about-jump{gap:8px;margin:22px 0 2px}
   .about-jump .btn{
     width:auto;
