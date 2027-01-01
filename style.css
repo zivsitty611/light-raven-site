@@ -1762,6 +1762,20 @@ body.lightbox-open{
   width:100%;
   flex:1 0 100%;
 }
+.about-jump{
+  display:flex;
+  flex-wrap:nowrap;
+  justify-content:center;
+  align-items:stretch;
+  gap:12px;
+  margin:28px 0 4px;
+}
+.about-jump .btn{
+  width:auto;
+  flex:0 1 auto;
+  max-width:calc(50% - 6px);
+  white-space:normal;
+}
 .path-about-link{
   flex:1 0 100%;
   width:100%;
@@ -2041,6 +2055,15 @@ h1,h2,h3,.display,.section-title,.path-heading,.footer-invite,.hero-kicker,.acce
   .lightbox-prev{inset-inline-start:8px}
   .lightbox-next{inset-inline-end:8px}
   .btn{width:100%;align-self:stretch;font-size:18px}
+  .about-jump{gap:8px;margin:22px 0 2px}
+  .about-jump .btn{
+    width:auto;
+    align-self:center;
+    min-height:44px;
+    padding:8px 10px;
+    font-size:14.5px;
+    line-height:1.25;
+  }
   .cta-row,
   .btn-row{width:100%}
   .gift-box-inner,
